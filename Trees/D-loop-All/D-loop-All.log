@@ -1,0 +1,648 @@
+IQ-TREE multicore version 2.2.2.2 COVID-edition for Linux 64-bit built Nov 16 2022
+Developed by Bui Quang Minh, James Barbetti, Nguyen Lam Tung,
+Olga Chernomor, Heiko Schmidt, Dominik Schrempf, Michael Woodhams, Ly Trong Nhan.
+
+Host:    ln01 (AVX512, FMA3, 376 GB RAM)
+Command: /usr/local/bin/iqtree2 --prefix D-loop-All -s /home/jc944626/CowmanLab/bioinfomaniacs/Tuna/Aligns/D-loop/Concatenated_Alignment_Cleaned.fasta -m MFP+MERGE --rcluster 10 -B 1000 --boot-trees --alrt 1000 -T AUTO
+Seed:    67099 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Sep 30 09:43:03 2025
+Kernel:  AVX+FMA - auto-detect threads (40 CPU cores detected)
+
+Reading alignment file /home/jc944626/CowmanLab/bioinfomaniacs/Tuna/Aligns/D-loop/Concatenated_Alignment_Cleaned.fasta ... Fasta format detected
+Reading fasta file: done in 0.00214 secs using 88.36% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 0.00582685 secs using 2925% CPU
+Alignment has 177 sequences with 891 columns, 342 distinct patterns
+228 parsimony-informative, 115 singleton sites, 548 constant sites
+                               Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00903369 secs using 3837% CPU
+   1  Thunnus_orientalis_JN631171.1    1.68%    passed     99.78%
+   2  Thunnus_orientalis_JN631172.1    2.92%    passed     98.79%
+   3  Thunnus_orientalis_JN631173.1    2.92%    passed     94.34%
+   4  Thunnus_orientalis_JN631174.1    2.92%    passed     96.25%
+   5  Thunnus_orientalis_JN631175.1    1.68%    passed     99.62%
+   6  Thunnus_orientalis_JN631176.1    1.68%    passed     99.62%
+   7  Thunnus_orientalis_JN631177.1    1.68%    passed     98.90%
+   8  Thunnus_orientalis_JN631178.1    2.92%    passed     98.09%
+   9  Thunnus_orientalis_JN631179.1    2.92%    passed     98.19%
+  10  Thunnus_orientalis_JN631180.1    2.92%    passed     99.64%
+  11  Thunnus_orientalis_JN631181.1    2.92%    passed     99.23%
+  12  Thunnus_orientalis_JN631182.1    2.92%    passed     95.81%
+  13  Thunnus_orientalis_JN631183.1    2.92%    passed     99.42%
+  14  Thunnus_orientalis_JN631184.1    2.92%    passed     99.33%
+  15  Thunnus_orientalis_JN631185.1    2.92%    passed     98.93%
+  16  Thunnus_orientalis_JN631186.1    2.92%    passed     96.36%
+  17  Thunnus_orientalis_JN631187.1    2.92%    passed     99.10%
+  18  Thunnus_orientalis_JN631188.1    2.92%    passed     99.03%
+  19  Thunnus_orientalis_JN631189.1    2.58%    passed     98.64%
+  20  Thunnus_orientalis_JN631190.1    2.92%    passed     98.89%
+  21  Thunnus_orientalis_JN631191.1    2.92%    passed     99.45%
+  22  Thunnus_orientalis_JN631192.1    2.92%    passed     98.44%
+  23  Thunnus_orientalis_JN631193.1    2.92%    passed     98.26%
+  24  Thunnus_orientalis_JN631194.1    1.68%    passed     98.84%
+  25  Thunnus_orientalis_JN631195.1    2.92%    passed     99.52%
+  26  Thunnus_orientalis_JN631196.1    2.92%    passed     94.34%
+  27  Thunnus_orientalis_JN631197.1    2.92%    passed     99.42%
+  28  Thunnus_orientalis_JN631198.1    3.03%    passed     97.05%
+  29  Thunnus_orientalis_JN631199.1    2.92%    passed     95.20%
+  30  Thunnus_orientalis_JN631200.1    2.92%    passed     97.27%
+  31  Thunnus_orientalis_JN631201.1    1.68%    passed     95.10%
+  32  Thunnus_orientalis_JN631202.1    2.92%    passed     97.02%
+  33  Thunnus_orientalis_JN631203.1    2.92%    passed     98.04%
+  34  Thunnus_orientalis_JN631204.1    2.92%    passed     98.04%
+  35  Thunnus_orientalis_JN631205.1    2.81%    passed     98.22%
+  36  Thunnus_orientalis_JN631206.1    2.92%    passed     99.45%
+  37  Thunnus_orientalis_JN631207.1    2.92%    passed     99.56%
+  38  Thunnus_orientalis_JN631208.1    2.92%    passed     98.23%
+  39  Thunnus_orientalis_JN631209.1    2.92%    passed     98.22%
+  40  Thunnus_orientalis_JN631210.1    2.92%    passed     99.18%
+  41  Thunnus_orientalis_JN631211.1    2.92%    passed     91.18%
+  42  Thunnus_orientalis_JN631212.1    2.92%    passed     99.80%
+  43  Thunnus_orientalis_JN631213.1    1.68%    passed     99.69%
+  44  Thunnus_orientalis_JN631214.1    2.92%    passed     95.74%
+  45  Thunnus_orientalis_JN631215.1    2.92%    passed     99.13%
+  46  Thunnus_orientalis_JN631216.1    2.92%    passed     99.45%
+  47  Thunnus_orientalis_JN631217.1    2.92%    passed     97.54%
+  48  Thunnus_orientalis_JN631218.1    2.92%    passed     99.64%
+  49  Thunnus_orientalis_JN631219.1    2.92%    passed     99.64%
+  50  Thunnus_orientalis_JN631220.1    2.92%    passed     97.27%
+  51  Thunnus_orientalis_JN631221.1    2.92%    passed     97.95%
+  52  Thunnus_orientalis_JN631222.1    2.92%    passed     98.19%
+  53  Thunnus_orientalis_JN631223.1    1.68%    passed     99.46%
+  54  Thunnus_orientalis_JN631224.1    2.92%    passed     95.96%
+  55  Thunnus_orientalis_JN631225.1    2.92%    passed     99.42%
+  56  Thunnus_orientalis_JN631226.1    2.92%    passed     98.12%
+  57  Thunnus_orientalis_JN631227.1    2.92%    passed     99.77%
+  58  Thunnus_orientalis_JN631228.1    2.92%    passed     99.11%
+  59  Thunnus_orientalis_JN631229.1    2.92%    passed     97.07%
+  60  Thunnus_orientalis_JN631230.1    2.92%    passed     98.25%
+  61  Thunnus_orientalis_JN631231.1    1.68%    passed     97.91%
+  62  Thunnus_orientalis_JN631232.1    3.03%    passed     98.31%
+  63  Thunnus_orientalis_JN631233.1    2.92%    passed     90.43%
+  64  Thunnus_orientalis_JN631234.1    2.92%    passed     97.29%
+  65  Thunnus_orientalis_JN631235.1    2.92%    passed     99.54%
+  66  Thunnus_orientalis_JN631236.1    1.68%    passed     98.85%
+  67  Thunnus_orientalis_JN631237.1    1.68%    passed     93.40%
+  68  Thunnus_orientalis_JN631238.1    2.92%    passed     98.49%
+  69  Thunnus_orientalis_JN631239.1    2.92%    passed     99.64%
+  70  Thunnus_orientalis_JN631240.1    3.03%    passed     98.74%
+  71  Thunnus_orientalis_JN631241.1    3.25%    passed     99.21%
+  72  Thunnus_orientalis_JN631242.1    2.92%    passed     99.54%
+  73  Thunnus_orientalis_JN631243.1    3.14%    passed     99.55%
+  74  Thunnus_orientalis_JN631244.1    2.92%    passed     99.95%
+  75  Thunnus_orientalis_JN631245.1    2.02%    passed     98.19%
+  76  Thunnus_orientalis_JN631246.1    3.03%    passed     98.77%
+  77  Thunnus_orientalis_JN631247.1    3.14%    passed     99.60%
+  78  Thunnus_orientalis_JN631248.1    1.91%    passed     99.07%
+  79  Thunnus_orientalis_JN631249.1    2.92%    passed     99.81%
+  80  Thunnus_orientalis_JN631250.1    2.58%    passed     97.85%
+  81  Thunnus_thynnus_MH626332.1       2.92%    passed     99.12%
+  82  Thunnus_thynnus_MH626333.1       2.81%    passed     98.96%
+  83  Thunnus_thynnus_MH626334.1       2.92%    passed     99.87%
+  84  Thunnus_thynnus_MH626335.1       2.92%    passed     99.94%
+  85  Thunnus_thynnus_MH626336.1       2.92%    passed     99.12%
+  86  Thunnus_thynnus_MH626337.1       2.92%    passed     99.29%
+  87  Thunnus_thynnus_MH626338.1       2.92%    passed     98.98%
+  88  Thunnus_thynnus_MH626339.1       2.92%    passed     99.30%
+  89  Thunnus_thynnus_MH626340.1       2.92%    passed     99.64%
+  90  Thunnus_thynnus_MH626341.1       2.81%    passed     98.48%
+  91  Thunnus_thynnus_MH626342.1       2.92%    passed     99.12%
+  92  Thunnus_thynnus_MH626343.1       2.92%    passed     98.23%
+  93  Thunnus_thynnus_MH626344.1       2.92%    passed     99.73%
+  94  Thunnus_thynnus_MH626345.1       2.92%    passed     99.60%
+  95  Thunnus_thynnus_MH626346.1       2.92%    passed     99.70%
+  96  Thunnus_thynnus_MH626347.1       2.92%    passed     97.85%
+  97  Thunnus_thynnus_MH626348.1       2.92%    passed     99.39%
+  98  Thunnus_thynnus_MH626349.1       2.92%    passed     99.60%
+  99  Thunnus_thynnus_MH626350.1       2.92%    passed     99.72%
+ 100  Thunnus_thynnus_MH626352.1       2.92%    passed     99.64%
+ 101  Thunnus_thynnus_MH626353.1       2.92%    passed     99.98%
+ 102  Thunnus_thynnus_MH626354.1       2.92%    passed     99.64%
+ 103  Thunnus_thynnus_MH626355.1       2.92%    passed     99.70%
+ 104  Thunnus_thynnus_MH626356.1       2.92%    passed     99.30%
+ 105  Thunnus_thynnus_MH626357.1       2.92%    passed     99.70%
+ 106  Thunnus_thynnus_MH626358.1       2.92%    passed     99.70%
+ 107  Thunnus_thynnus_MH626359.1       2.92%    passed     97.85%
+ 108  Thunnus_thynnus_MH626360.1       2.81%    passed     99.37%
+ 109  Thunnus_thynnus_MH626361.1       2.92%    passed     99.64%
+ 110  Thunnus_thynnus_MH626362.1       2.92%    passed     99.90%
+ 111  Thunnus_thynnus_MH626363.1       3.03%    passed     99.83%
+ 112  Thunnus_thynnus_MH626364.1       2.92%    passed     97.85%
+ 113  Thunnus_thynnus_MH626365.1       2.92%    passed     99.63%
+ 114  Thunnus_thynnus_MH626366.1       2.92%    passed     99.90%
+ 115  Thunnus_thynnus_MH626368.1       3.03%    passed     98.71%
+ 116  Thunnus_thynnus_MH626369.1       2.92%    passed     98.98%
+ 117  Thunnus_thynnus_MH626370.1       2.92%    passed     99.90%
+ 118  Thunnus_thynnus_MH626372.1       2.92%    passed     99.03%
+ 119  Thunnus_thynnus_MH626373.1       2.92%    passed     95.57%
+ 120  Thunnus_thynnus_MH626374.1       2.92%    passed     98.03%
+ 121  Thunnus_thynnus_MH626375.1       3.03%    passed     99.51%
+ 122  Thunnus_thynnus_MH626377.1       2.92%    passed     99.63%
+ 123  Thunnus_thynnus_MH626381.1       2.92%    passed     99.70%
+ 124  Thunnus_thynnus_MH626382.1       2.92%    passed     99.03%
+ 125  Thunnus_thynnus_MH626383.1       2.92%    passed     99.03%
+ 126  Thunnus_thynnus_MH626385.1       2.92%    passed     97.92%
+ 127  Thunnus_thynnus_MH626386.1       2.92%    passed     94.43%
+ 128  Thunnus_thynnus_MH626387.1       2.92%    passed     99.94%
+ 129  Thunnus_thynnus_MH626388.1       2.92%    passed     99.60%
+ 130  Thunnus_thynnus_MH626389.1       2.92%    passed     99.30%
+ 131  Thunnus_thynnus_MH626390.1       2.92%    passed     99.70%
+ 132  Thunnus_thynnus_MH626391.1       2.92%    passed     99.36%
+ 133  Thunnus_thynnus_MH626392.1       3.03%    passed     99.74%
+ 134  Thunnus_thynnus_MH626393.1       3.03%    passed     99.51%
+ 135  Thunnus_thynnus_MH626394.1       2.92%    passed     97.74%
+ 136  Thunnus_thynnus_MH626395.1       2.92%    passed     98.88%
+ 137  Thunnus_thynnus_MH626398.1       2.92%    passed     97.85%
+ 138  Thunnus_thynnus_MH626401.1       2.92%    passed     99.73%
+ 139  Thunnus_thynnus_AB097669         2.92%    passed     98.71%
+ 140  Thunnus_alalunga_AB101291        2.81%    passed     98.97%
+ 141  Thunnus_thynnus_AY302574         2.92%    passed     97.85%
+ 142  Thunnus_thynnus_GU256522         2.92%    passed     98.51%
+ 143  Thunnus_maccoyii_GU256523        6.62%    passed     89.80%
+ 144  Thunnus_orientalis_GU256524      2.92%    passed     88.20%
+ 145  Thunnus_obesus_GU256525          3.93%    passed     91.84%
+ 146  Thunnus_alalunga_GU256526        2.81%    passed     99.83%
+ 147  Thunnus_albacares_GU256528       2.92%    passed     94.72%
+ 148  Thunnus_tonggol_HQ425780         2.81%    passed     89.13%
+ 149  Thunnus_thynnus_JN086149         3.03%    passed     99.75%
+ 150  Thunnus_maccoyii_JN086150        7.18%    passed     83.17%
+ 151  Thunnus_alalunga_JN086151        2.92%    passed     98.25%
+ 152  Thunnus_obesus_JN086152          4.15%    passed     91.76%
+ 153  Thunnus_albacares_JN086153       4.49%    passed     92.60%
+ 154  Thunnus_tonggol_JN086154         4.94%    passed     89.00%
+ 155  Thunnus_thynnus_KF906720         2.69%    passed     94.06%
+ 156  Thunnus_orientalis_KF906721      2.69%    passed     78.11%
+ 157  Thunnus_maccoyii_KF925362        2.69%    passed     24.45%
+ 158  Thunnus_atlanticus_KM405517      2.92%    passed     77.67%
+ 159  Thunnus_albacares_KM588080       2.92%    passed     96.81%
+ 160  Thunnus_alalunga_KP259549        2.92%    passed     99.75%
+ 161  Thunnus_albacares_KP259550       2.92%    passed     97.78%
+ 162  Thunnus_albacares_KT724724       2.92%    passed     93.04%
+ 163  Thunnus_atlanticus_KU955343      2.92%    passed     77.92%
+ 164  Thunnus_atlanticus_KU955344      2.92%    passed     64.59%
+ 165  Thunnus_obesus_KY400011          3.48%    passed     83.58%
+ 166  Thunnus_tonggol_MW232430         2.81%    passed     86.38%
+ 167  Thunnus_tonggol_MW232431         2.81%    passed     88.15%
+ 168  Thunnus_thynnus_NC_004901        2.92%    passed     97.85%
+ 169  Thunnus_alalunga_NC_005317       2.81%    passed     98.97%
+ 170  Thunnus_orientalis_NC_008455     2.92%    passed     99.18%
+ 171  Thunnus_thynnus_NC_014052        2.92%    passed     98.51%
+ 172  Thunnus_obesus_NC_014059         3.93%    passed     91.84%
+ 173  Thunnus_albacares_NC_014061      2.92%    passed     94.72%
+ 174  Thunnus_maccoyii_NC_014101       6.62%    passed     89.80%
+ 175  Thunnus_tonggol_NC_020673        2.81%    passed     89.13%
+ 176  Thunnus_atlanticus_NC_025519     2.92%    passed     77.67%
+ 177  Thunnus_maccoyii_PV069719        3.25%    passed     88.79%
+****  TOTAL                            2.94%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: Thunnus_orientalis_JN631204.1 is identical to Thunnus_orientalis_JN631203.1 but kept for subsequent analysis
+NOTE: Thunnus_alalunga_NC_005317 is identical to Thunnus_alalunga_AB101291 but kept for subsequent analysis
+NOTE: Thunnus_thynnus_NC_004901 is identical to Thunnus_thynnus_AY302574 but kept for subsequent analysis
+NOTE: Thunnus_thynnus_NC_014052 is identical to Thunnus_thynnus_GU256522 but kept for subsequent analysis
+NOTE: Thunnus_maccoyii_NC_014101 is identical to Thunnus_maccoyii_GU256523 but kept for subsequent analysis
+NOTE: Thunnus_obesus_NC_014059 is identical to Thunnus_obesus_GU256525 but kept for subsequent analysis
+NOTE: Thunnus_albacares_NC_014061 is identical to Thunnus_albacares_GU256528 but kept for subsequent analysis
+NOTE: Thunnus_tonggol_NC_020673 is identical to Thunnus_tonggol_HQ425780 but kept for subsequent analysis
+NOTE: Thunnus_atlanticus_NC_025519 is identical to Thunnus_atlanticus_KM405517 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.0062248 secs using 3531% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.013 seconds
+Measuring multi-threading efficiency up to 40 CPU cores
+Increase to 10 rounds for branch lengths
+348 trees examined
+Threads: 1 / Time: 40.113 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -21123
+Threads: 2 / Time: 40.126 sec / Speedup: 1.000 / Efficiency: 50% / LogL: -21123
+Determining AUTO threadcount: done in 80.2403 secs using 146.7% CPU
+BEST NUMBER OF THREADS: 1
+
+Perform fast likelihood tree search using GTR+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Optimizing NNI: done in 0.330624 secs using 97.95% CPU
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -7106.839
+Optimal log-likelihood: -7106.671
+Rate parameters:  A-C: 1.79401  A-G: 18.41125  A-T: 1.42779  C-G: 1.25578  C-T: 14.07116  G-T: 1.00000
+Base frequencies:  A: 0.313  C: 0.226  G: 0.154  T: 0.306
+Proportion of invariable sites: 0.322
+Gamma shape alpha: 0.413
+Parameters optimization took 1 rounds (0.108 sec)
+Time for fast ML tree search: 1.286 seconds
+
+NOTE: ModelFinder requires 21 MB RAM!
+ModelFinder will test up to 484 DNA models (sample size: 891) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  GTR+F         7787.296     359 16292.593    16779.372    18013.044
+  2  GTR+F+I       7344.862     360 15409.723    15900.139    17134.967
+  3  GTR+F+G4      7130.658     360 14981.317    15471.732    16706.561
+  4  GTR+F+I+G4    7106.454     361 14934.909    15428.980    16664.945
+  5  GTR+F+R2      7094.487     361 14910.975    15405.046    16641.011
+  6  GTR+F+R3      7054.356     363 14834.712    15336.161    16574.333
+  7  GTR+F+R4      7054.246     365 14838.491    15347.405    16587.697
+ 14  GTR+F+I+R2    7069.906     362 14863.813    15361.563    16598.642
+ 15  GTR+F+I+R3    7053.211     364 14834.422    15339.593    16578.835
+ 16  GTR+F+I+R4    7052.707     366 14837.415    15350.094    16591.413
+ 28  SYM+R3        7079.711     360 14879.422    15369.837    16604.666
+ 37  SYM+I+R3      7077.465     361 14876.930    15371.001    16606.966
+ 50  TVM+F+R3      7057.979     362 14839.957    15337.707    16574.786
+ 59  TVM+F+I+R3    7054.745     363 14835.489    15336.939    16575.110
+ 72  TVMe+R3       7080.383     359 14878.765    15365.545    16599.217
+ 81  TVMe+I+R3     7078.278     360 14876.555    15366.970    16601.799
+ 94  TIM3+F+R3     7057.242     361 14836.484    15330.556    16566.520
+103  TIM3+F+I+R3   7055.898     362 14835.796    15333.546    16570.624
+116  TIM3e+R3      7096.433     358 14908.867    15392.032    16624.526
+125  TIM3e+I+R3    7094.041     359 14906.081    15392.861    16626.533
+138  TIM2+F+R3     7054.707     361 14831.413    15325.485    16561.450
+147  TIM2+F+I+R3   7053.501     362 14831.002    15328.752    16565.831
+160  TIM2e+R3      7080.170     358 14876.340    15359.505    16591.999
+169  TIM2e+I+R3    7077.748     359 14873.497    15360.277    16593.949
+182  TIM+F+R3      7057.652     361 14837.304    15331.376    16567.341
+191  TIM+F+I+R3    7056.071     362 14836.142    15333.892    16570.971
+204  TIMe+R3       7096.492     358 14908.983    15392.148    16624.642
+213  TIMe+I+R3     7093.960     359 14905.919    15392.699    16626.371
+226  TPM3u+F+R3    7060.875     360 14841.750    15332.166    16566.994
+235  TPM3u+F+I+R3  7057.707     361 14837.413    15331.485    16567.450
+248  TPM3+R3       7097.155     357 14908.310    15387.882    16619.176
+257  TPM3+I+R3     7094.943     358 14905.886    15389.052    16621.546
+270  TPM2u+F+R3    7058.284     360 14836.568    15326.983    16561.812
+279  TPM2u+F+I+R3  7055.033     361 14832.066    15326.138    16562.103
+292  TPM2+R3       7080.658     357 14875.316    15354.888    16586.183
+301  TPM2+I+R3     7078.502     358 14873.003    15356.169    16588.662
+314  K3Pu+F+R3     7061.230     360 14842.459    15332.874    16567.703
+323  K3Pu+F+I+R3   7057.996     361 14837.992    15332.063    16568.028
+336  K3P+R3        7097.012     357 14908.024    15387.596    16618.891
+345  K3P+I+R3      7094.833     358 14905.666    15388.831    16621.325
+358  TN+F+R3       7057.653     360 14835.306    15325.721    16560.550
+367  TN+F+I+R3     7056.062     361 14834.124    15328.196    16564.160
+380  TNe+R3        7096.829     357 14907.659    15387.231    16618.526
+389  TNe+I+R3      7094.291     358 14904.582    15387.747    16620.241
+402  HKY+F+R3      7061.233     359 14840.466    15327.246    16560.918
+411  HKY+F+I+R3    7057.996     360 14835.991    15326.406    16561.235
+424  K2P+R3        7097.345     356 14906.691    15382.691    16612.765
+433  K2P+I+R3      7095.164     357 14904.328    15383.900    16615.195
+446  F81+F+R3      7626.781     358 15969.563    16452.728    17685.222
+455  F81+F+I+R3    7626.572     359 15971.144    16457.924    17691.596
+468  JC+R3         7637.008     355 15984.016    16456.465    17685.299
+477  JC+I+R3       7635.942     356 15983.884    16459.884    17689.959
+Akaike Information Criterion:           TIM2+F+I+R3
+Corrected Akaike Information Criterion: TIM2+F+R3
+Bayesian Information Criterion:         TN+F+R3
+Best-fit model: TN+F+R3 chosen according to BIC
+
+All model information printed to D-loop-All.model.gz
+CPU time for ModelFinder: 184.439 seconds (0h:3m:4s)
+Wall-clock time for ModelFinder: 146.633 seconds (0h:2m:26s)
+Generating 1000 samples for ultrafast bootstrap (seed: 67099)...
+
+NOTE: 7 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -7057.653
+Optimal log-likelihood: -7057.651
+Rate parameters:  A-C: 1.00000  A-G: 12.83705  A-T: 1.00000  C-G: 1.00000  C-T: 9.78152  G-T: 1.00000
+Base frequencies:  A: 0.313  C: 0.226  G: 0.154  T: 0.306
+Site proportion and rates:  (0.802,0.207) (0.138,2.296) (0.060,8.646)
+Parameters optimization took 1 rounds (0.060 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.126981 secs using 99.67% CPU
+Computing ML distances took 0.127231 sec (of wall-clock time) 0.126815 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000724457 secs using 153.5% CPU
+Constructing RapidNJ tree: done in 0.00187366 secs using 198.8% CPU
+Computing RapidNJ tree took 0.002723 sec (of wall-clock time) 0.004910 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -7200.944
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 1.763 second
+Computing log-likelihood of 98 initial trees ... 1.219 seconds
+Current best score: -7057.651
+
+Do NNI search on 20 best initial trees
+Optimizing NNI: done in 0.357955 secs using 96.98% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -7056.119
+Optimizing NNI: done in 0.653148 secs using 98.7% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -7043.460
+Optimizing NNI: done in 0.679206 secs using 98.3% CPU
+Optimizing NNI: done in 0.787316 secs using 97.36% CPU
+Optimizing NNI: done in 0.725028 secs using 98.94% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 5: -7039.412
+Optimizing NNI: done in 0.74964 secs using 99.37% CPU
+Optimizing NNI: done in 0.409789 secs using 98.55% CPU
+Optimizing NNI: done in 1.05481 secs using 98.06% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 8: -7038.275
+Optimizing NNI: done in 0.8986 secs using 98.99% CPU
+Optimizing NNI: done in 0.656438 secs using 99.31% CPU
+Iteration 10 / LogL: -7063.855 / Time: 0h:0m:10s
+Optimizing NNI: done in 0.513564 secs using 98.99% CPU
+Optimizing NNI: done in 0.7484 secs using 98.43% CPU
+Optimizing NNI: done in 0.67304 secs using 98.58% CPU
+Optimizing NNI: done in 0.610895 secs using 98.62% CPU
+Optimizing NNI: done in 0.533083 secs using 98.64% CPU
+Optimizing NNI: done in 0.493376 secs using 99.16% CPU
+Optimizing NNI: done in 0.706048 secs using 98.63% CPU
+Optimizing NNI: done in 0.75608 secs using 98.58% CPU
+Optimizing NNI: done in 0.836281 secs using 98.45% CPU
+Optimizing NNI: done in 0.781397 secs using 98.36% CPU
+Iteration 20 / LogL: -7064.539 / Time: 0h:0m:17s
+Finish initializing candidate tree set (20)
+Current best tree score: -7038.275 / CPU time: 17.283
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Optimizing NNI: done in 0.703509 secs using 98.35% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 21: -7035.297
+Optimizing NNI: done in 0.736214 secs using 98.27% CPU
+Optimizing NNI: done in 0.721961 secs using 98.38% CPU
+Optimizing NNI: done in 0.316229 secs using 98.5% CPU
+Optimizing NNI: done in 0.611062 secs using 97.81% CPU
+Optimizing NNI: done in 0.618719 secs using 98.31% CPU
+Optimizing NNI: done in 0.355521 secs using 98.08% CPU
+Optimizing NNI: done in 0.626375 secs using 98.65% CPU
+Optimizing NNI: done in 0.725599 secs using 98.39% CPU
+Optimizing NNI: done in 0.621638 secs using 98% CPU
+Iteration 30 / LogL: -7043.190 / Time: 0h:0m:23s (0h:1m:14s left)
+Optimizing NNI: done in 0.660779 secs using 97.65% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 31: -7035.188
+Optimizing NNI: done in 0.835067 secs using 98.93% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 32: -7033.680
+Optimizing NNI: done in 0.678357 secs using 97.7% CPU
+Optimizing NNI: done in 0.518191 secs using 98.22% CPU
+Optimizing NNI: done in 0.603343 secs using 98.44% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 35: -7032.266
+Optimizing NNI: done in 0.679663 secs using 98.59% CPU
+Optimizing NNI: done in 0.693749 secs using 97.61% CPU
+Optimizing NNI: done in 0.570826 secs using 98.19% CPU
+Optimizing NNI: done in 0.491978 secs using 99.16% CPU
+Optimizing NNI: done in 0.589932 secs using 98.41% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 40: -7032.183
+Iteration 40 / LogL: -7032.183 / Time: 0h:0m:30s (0h:1m:18s left)
+Optimizing NNI: done in 0.607532 secs using 97.63% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 41: -7031.733
+Optimizing NNI: done in 0.620554 secs using 98.32% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 42: -7029.879
+Optimizing NNI: done in 0.572185 secs using 98.02% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 43: -7029.656
+Optimizing NNI: done in 0.627697 secs using 98.02% CPU
+Optimizing NNI: done in 0.59062 secs using 97.4% CPU
+Optimizing NNI: done in 0.617292 secs using 98.31% CPU
+Optimizing NNI: done in 0.606648 secs using 98.45% CPU
+Optimizing NNI: done in 0.609974 secs using 97.64% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 48: -7029.373
+Optimizing NNI: done in 0.824524 secs using 97.71% CPU
+Optimizing NNI: done in 0.37876 secs using 96.34% CPU
+Iteration 50 / LogL: -7130.666 / Time: 0h:0m:37s (0h:1m:14s left)
+Log-likelihood cutoff on original alignment: -7092.025
+UFBoot trees printed to D-loop-All.ufboot
+Optimizing NNI: done in 0.844656 secs using 98.35% CPU
+Optimizing NNI: done in 0.752365 secs using 98.97% CPU
+Optimizing NNI: done in 0.558896 secs using 98.69% CPU
+Optimizing NNI: done in 0.543956 secs using 98.3% CPU
+Optimizing NNI: done in 0.636292 secs using 97.26% CPU
+Optimizing NNI: done in 0.661551 secs using 98.11% CPU
+Optimizing NNI: done in 0.648681 secs using 98.23% CPU
+Optimizing NNI: done in 0.656491 secs using 97.03% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 58: -7028.952
+Optimizing NNI: done in 0.671183 secs using 97.39% CPU
+Optimizing NNI: done in 0.615673 secs using 99.12% CPU
+Iteration 60 / LogL: -7029.907 / Time: 0h:0m:44s (0h:1m:14s left)
+Optimizing NNI: done in 0.626275 secs using 98.65% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 61: -7028.185
+Optimizing NNI: done in 0.501642 secs using 99.17% CPU
+Optimizing NNI: done in 0.606055 secs using 98.12% CPU
+Optimizing NNI: done in 0.57347 secs using 97.5% CPU
+Optimizing NNI: done in 0.702386 secs using 98.2% CPU
+Optimizing NNI: done in 0.469591 secs using 97.85% CPU
+Optimizing NNI: done in 0.633792 secs using 98.03% CPU
+Optimizing NNI: done in 0.603238 secs using 98.28% CPU
+Optimizing NNI: done in 0.774265 secs using 98.99% CPU
+Optimizing NNI: done in 0.639068 secs using 97.73% CPU
+Iteration 70 / LogL: -7033.303 / Time: 0h:0m:51s (0h:1m:7s left)
+Optimizing NNI: done in 0.574115 secs using 97.5% CPU
+Optimizing NNI: done in 0.646691 secs using 97.45% CPU
+Optimizing NNI: done in 0.759027 secs using 98.19% CPU
+Optimizing NNI: done in 0.640033 secs using 97.9% CPU
+Optimizing NNI: done in 0.769508 secs using 98.21% CPU
+Optimizing NNI: done in 0.749925 secs using 98.17% CPU
+Optimizing NNI: done in 0.657862 secs using 97.64% CPU
+Optimizing NNI: done in 0.642551 secs using 97.9% CPU
+Optimizing NNI: done in 0.534478 secs using 98.83% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 79: -7027.601
+Optimizing NNI: done in 0.629139 secs using 97.86% CPU
+Iteration 80 / LogL: -7028.993 / Time: 0h:0m:58s (0h:1m:12s left)
+Optimizing NNI: done in 0.728795 secs using 98.53% CPU
+Optimizing NNI: done in 0.675173 secs using 98.14% CPU
+Optimizing NNI: done in 0.512438 secs using 96.85% CPU
+Optimizing NNI: done in 0.789352 secs using 97.87% CPU
+Optimizing NNI: done in 0.63833 secs using 98.2% CPU
+Optimizing NNI: done in 0.546296 secs using 97.57% CPU
+Optimizing NNI: done in 0.785559 secs using 99% CPU
+Optimizing NNI: done in 0.580446 secs using 98.56% CPU
+Optimizing NNI: done in 0.594541 secs using 98.76% CPU
+Optimizing NNI: done in 0.67828 secs using 98.15% CPU
+Iteration 90 / LogL: -7037.015 / Time: 0h:1m:4s (0h:1m:4s left)
+Optimizing NNI: done in 0.650463 secs using 98.54% CPU
+Optimizing NNI: done in 0.728666 secs using 99.22% CPU
+Optimizing NNI: done in 0.606983 secs using 98.45% CPU
+Optimizing NNI: done in 0.604447 secs using 97.78% CPU
+Optimizing NNI: done in 0.629891 secs using 97.86% CPU
+Optimizing NNI: done in 0.70506 secs using 98.77% CPU
+Optimizing NNI: done in 0.639028 secs using 98.05% CPU
+Optimizing NNI: done in 0.69533 secs using 97.9% CPU
+Optimizing NNI: done in 0.940887 secs using 98.17% CPU
+Optimizing NNI: done in 0.780691 secs using 98.62% CPU
+Iteration 100 / LogL: -7028.659 / Time: 0h:1m:11s (0h:0m:57s left)
+Log-likelihood cutoff on original alignment: -7092.025
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.994
+UFBoot trees printed to D-loop-All.ufboot
+Optimizing NNI: done in 0.723886 secs using 98.39% CPU
+Optimizing NNI: done in 0.744544 secs using 97.75% CPU
+Optimizing NNI: done in 0.639889 secs using 97.9% CPU
+Optimizing NNI: done in 0.666077 secs using 98.12% CPU
+Optimizing NNI: done in 0.557083 secs using 96.36% CPU
+Optimizing NNI: done in 0.819634 secs using 98.06% CPU
+Optimizing NNI: done in 0.603908 secs using 97.95% CPU
+Optimizing NNI: done in 0.659044 secs using 98.1% CPU
+Optimizing NNI: done in 0.539353 secs using 98.47% CPU
+BETTER TREE FOUND at iteration 109: -7027.596
+Optimizing NNI: done in 0.887203 secs using 98.19% CPU
+Iteration 110 / LogL: -7028.664 / Time: 0h:1m:19s (0h:1m:12s left)
+Optimizing NNI: done in 0.5946 secs using 98.42% CPU
+Optimizing NNI: done in 0.640157 secs using 97.89% CPU
+Optimizing NNI: done in 0.735333 secs using 98.27% CPU
+Optimizing NNI: done in 0.607879 secs using 97.3% CPU
+Optimizing NNI: done in 0.653832 secs using 98.85% CPU
+Optimizing NNI: done in 0.583271 secs using 98.91% CPU
+Optimizing NNI: done in 0.592233 secs using 98.58% CPU
+Optimizing NNI: done in 0.716515 secs using 98.51% CPU
+Optimizing NNI: done in 0.529663 secs using 98.63% CPU
+Optimizing NNI: done in 0.846921 secs using 98.7% CPU
+Iteration 120 / LogL: -7034.403 / Time: 0h:1m:26s (0h:1m:4s left)
+Optimizing NNI: done in 0.785563 secs using 97.86% CPU
+Optimizing NNI: done in 0.612339 secs using 97.81% CPU
+Optimizing NNI: done in 0.718958 secs using 98.24% CPU
+Optimizing NNI: done in 0.465661 secs using 98.05% CPU
+Optimizing NNI: done in 0.474838 secs using 97.87% CPU
+Optimizing NNI: done in 0.814554 secs using 97.68% CPU
+Optimizing NNI: done in 0.55426 secs using 97.97% CPU
+Optimizing NNI: done in 0.564862 secs using 98.35% CPU
+Optimizing NNI: done in 0.585091 secs using 99.42% CPU
+Optimizing NNI: done in 0.60767 secs using 98.78% CPU
+Iteration 130 / LogL: -7029.384 / Time: 0h:1m:32s (0h:0m:56s left)
+Optimizing NNI: done in 0.62451 secs using 97.69% CPU
+Optimizing NNI: done in 0.585893 secs using 98.4% CPU
+Optimizing NNI: done in 0.647753 secs using 98.53% CPU
+Optimizing NNI: done in 0.671553 secs using 98.72% CPU
+Optimizing NNI: done in 0.949871 secs using 98.29% CPU
+Optimizing NNI: done in 0.593796 secs using 97.58% CPU
+Optimizing NNI: done in 0.852082 secs using 98.48% CPU
+Optimizing NNI: done in 0.725979 secs using 98.66% CPU
+Optimizing NNI: done in 0.734006 secs using 97.86% CPU
+Optimizing NNI: done in 0.672665 secs using 97.54% CPU
+Iteration 140 / LogL: -7028.738 / Time: 0h:1m:40s (0h:0m:49s left)
+Optimizing NNI: done in 0.513943 secs using 97.63% CPU
+Optimizing NNI: done in 0.787931 secs using 99.26% CPU
+Optimizing NNI: done in 0.608586 secs using 97.96% CPU
+Optimizing NNI: done in 0.776173 secs using 97.84% CPU
+Optimizing NNI: done in 0.622484 secs using 98.48% CPU
+Optimizing NNI: done in 0.735007 secs using 98.41% CPU
+Optimizing NNI: done in 0.578659 secs using 98.9% CPU
+Optimizing NNI: done in 0.55243 secs using 98.68% CPU
+Optimizing NNI: done in 0.745465 secs using 98.43% CPU
+Optimizing NNI: done in 0.736979 secs using 98.55% CPU
+Iteration 150 / LogL: -7037.436 / Time: 0h:1m:46s (0h:0m:42s left)
+Log-likelihood cutoff on original alignment: -7092.025
+UFBoot trees printed to D-loop-All.ufboot
+Optimizing NNI: done in 0.702997 secs using 97.64% CPU
+Optimizing NNI: done in 0.722047 secs using 98.66% CPU
+Optimizing NNI: done in 0.742045 secs using 98.29% CPU
+Optimizing NNI: done in 0.717144 secs using 97.54% CPU
+Optimizing NNI: done in 0.636382 secs using 98.51% CPU
+Optimizing NNI: done in 0.659747 secs using 98.4% CPU
+Optimizing NNI: done in 0.690056 secs using 98.61% CPU
+Optimizing NNI: done in 0.593659 secs using 98.42% CPU
+Optimizing NNI: done in 0.570915 secs using 99.24% CPU
+Optimizing NNI: done in 0.589209 secs using 98.75% CPU
+Iteration 160 / LogL: -7028.391 / Time: 0h:1m:54s (0h:0m:35s left)
+Optimizing NNI: done in 0.773083 secs using 97.96% CPU
+Optimizing NNI: done in 0.369465 secs using 98.41% CPU
+Optimizing NNI: done in 0.684535 secs using 98.45% CPU
+Optimizing NNI: done in 0.587774 secs using 98.24% CPU
+Optimizing NNI: done in 0.586586 secs using 99.25% CPU
+Optimizing NNI: done in 0.613851 secs using 99.12% CPU
+Optimizing NNI: done in 0.617675 secs using 98.15% CPU
+Optimizing NNI: done in 0.636457 secs using 98.35% CPU
+Optimizing NNI: done in 0.604443 secs using 98.11% CPU
+Optimizing NNI: done in 0.759249 secs using 98.58% CPU
+Iteration 170 / LogL: -7027.600 / Time: 0h:2m:1s (0h:0m:27s left)
+Optimizing NNI: done in 0.600899 secs using 98.27% CPU
+Optimizing NNI: done in 0.635281 secs using 98.67% CPU
+Optimizing NNI: done in 0.807834 secs using 98.41% CPU
+Optimizing NNI: done in 0.628298 secs using 97.38% CPU
+Optimizing NNI: done in 0.498818 secs using 98.17% CPU
+Optimizing NNI: done in 0.571043 secs using 98.54% CPU
+Optimizing NNI: done in 0.85641 secs using 98.37% CPU
+Optimizing NNI: done in 0.641886 secs using 97.75% CPU
+Optimizing NNI: done in 0.660971 secs using 97.95% CPU
+Optimizing NNI: done in 0.650444 secs using 98.38% CPU
+Iteration 180 / LogL: -7029.432 / Time: 0h:2m:7s (0h:0m:20s left)
+Optimizing NNI: done in 0.65891 secs using 98.55% CPU
+Optimizing NNI: done in 0.690753 secs using 98.61% CPU
+Optimizing NNI: done in 0.581082 secs using 98.05% CPU
+Optimizing NNI: done in 0.577278 secs using 97.52% CPU
+Optimizing NNI: done in 0.543576 secs using 99.21% CPU
+Optimizing NNI: done in 0.742222 secs using 98.02% CPU
+Optimizing NNI: done in 0.636192 secs using 98.82% CPU
+Optimizing NNI: done in 0.571958 secs using 98.72% CPU
+Optimizing NNI: done in 0.682264 secs using 97.13% CPU
+Optimizing NNI: done in 0.736437 secs using 98.55% CPU
+Iteration 190 / LogL: -7034.142 / Time: 0h:2m:14s (0h:0m:13s left)
+Optimizing NNI: done in 0.60566 secs using 98.78% CPU
+Optimizing NNI: done in 0.63518 secs using 98.82% CPU
+Optimizing NNI: done in 0.783479 secs using 98.49% CPU
+Optimizing NNI: done in 0.725197 secs using 97.84% CPU
+Optimizing NNI: done in 0.611172 secs using 96.67% CPU
+Optimizing NNI: done in 0.617694 secs using 97.83% CPU
+Optimizing NNI: done in 0.689796 secs using 98.17% CPU
+Optimizing NNI: done in 0.516655 secs using 98.22% CPU
+Optimizing NNI: done in 0.625315 secs using 97.69% CPU
+Optimizing NNI: done in 0.704908 secs using 98.77% CPU
+Iteration 200 / LogL: -7031.570 / Time: 0h:2m:21s (0h:0m:6s left)
+Log-likelihood cutoff on original alignment: -7092.025
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+UFBoot trees printed to D-loop-All.ufboot
+Optimizing NNI: done in 0.6197 secs using 98.31% CPU
+Optimizing NNI: done in 0.617047 secs using 99.12% CPU
+Optimizing NNI: done in 0.629424 secs using 98.5% CPU
+Optimizing NNI: done in 0.674933 secs using 97.11% CPU
+Optimizing NNI: done in 0.650888 secs using 98.69% CPU
+Optimizing NNI: done in 0.582643 secs using 98.22% CPU
+Optimizing NNI: done in 0.607153 secs using 97.46% CPU
+Optimizing NNI: done in 0.532664 secs using 98.64% CPU
+Optimizing NNI: done in 0.699682 secs using 98.34% CPU
+Optimizing NNI: done in 0.589265 secs using 97.9% CPU
+Iteration 210 / LogL: -7034.021 / Time: 0h:2m:28s (0h:1m:3s left)
+TREE SEARCH COMPLETED AFTER 210 ITERATIONS / Time: 0h:2m:28s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -7027.596
+2. Current log-likelihood: -7027.580
+Optimal log-likelihood: -7027.578
+Rate parameters:  A-C: 1.00000  A-G: 12.46366  A-T: 1.00000  C-G: 1.00000  C-T: 9.95457  G-T: 1.00000
+Base frequencies:  A: 0.313  C: 0.226  G: 0.154  T: 0.306
+Site proportion and rates:  (0.825,0.227) (0.134,2.956) (0.041,10.168)
+Parameters optimization took 2 rounds (0.141 sec)
+BEST SCORE FOUND : -7027.578
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+2.531 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file D-loop-All.splits.nex
+Total tree length: 1.391
+
+Total number of iterations: 210
+CPU time used for tree search: 145.519 sec (0h:2m:25s)
+Wall-clock time used for tree search: 148.228 sec (0h:2m:28s)
+Total CPU time used: 148.959 sec (0h:2m:28s)
+Total wall-clock time used: 151.691 sec (0h:2m:31s)
+UFBoot trees printed to D-loop-All.ufboot
+
+Computing bootstrap consensus tree...
+Reading input file D-loop-All.splits.nex...
+177 taxa and 1748 splits.
+Consensus tree written to D-loop-All.contree
+Reading input trees file D-loop-All.contree
+Log-likelihood of consensus tree: -7027.619
+
+Analysis results written to: 
+  IQ-TREE report:                D-loop-All.iqtree
+  Maximum-likelihood tree:       D-loop-All.treefile
+  Likelihood distances:          D-loop-All.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          D-loop-All.splits.nex
+  Consensus tree:                D-loop-All.contree
+  UFBoot trees:                  D-loop-All.ufboot
+  Screen log file:               D-loop-All.log
+
+Date and Time: Tue Sep 30 09:48:02 2025

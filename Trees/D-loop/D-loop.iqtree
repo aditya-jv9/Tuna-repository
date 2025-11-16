@@ -1,0 +1,912 @@
+IQ-TREE 2.2.2.2 COVID-edition built Nov 16 2022
+
+Input file name: /home/jc944626/CowmanLab/bioinfomaniacs/Tuna/Aligns/D-loop/Concatenated_Alignment_Cleaned.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 897193
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 176 sequences with 891 nucleotide sites
+Number of constant sites: 552 (= 61.9529% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 552 (= 61.9529% of all sites)
+Number of parsimony informative sites: 227
+Number of distinct site patterns: 339
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+I+R3
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+HKY+F+I+R3        -6927.837   14571.674 -   0.0211   15054.839 +    0.172   16287.333 +    0.221
+TN+F+R3           -6927.898   14571.795 -   0.0198   15054.961 +    0.162   16287.455 +    0.208
+HKY+F+R3          -6931.706   14577.412 -   0.0012   15056.984 +   0.0587   16288.279 +    0.138
+TN+F+I+R3         -6925.292   14568.584 +   0.0988   15055.363 +    0.132   16289.035 +   0.0943
+TIM2+F+R3         -6925.300   14568.600 +    0.098   15055.380 +    0.131   16289.052 +   0.0936
+TPM2u+F+I+R3      -6925.324   14568.649 +   0.0956   15055.428 +    0.128   16289.100 +   0.0913
+TPM2u+F+R3        -6929.060   14574.121 -   0.0062   15057.286 +   0.0505   16289.780 +    0.065
+TIM2+F+I+R3       -6922.878   14565.756 +    0.406   15056.171 +   0.0882   16291.000 -   0.0353
+TIM3+F+R3         -6927.496   14572.993 -   0.0109   15059.772 -   0.0146   16293.444 -   0.0104
+TPM3u+F+I+R3      -6927.543   14573.086 -   0.0104   15059.866 -   0.0139   16293.538 -  0.00993
+K3Pu+F+I+R3       -6927.823   14573.645 -  0.00786   15060.425 -   0.0105   16294.097 -  0.00751
+TIM+F+R3          -6927.884   14573.768 -  0.00739   15060.548 -  0.00989   16294.220 -  0.00706
+TPM3u+F+R3        -6931.410   14578.820 - 0.000591   15061.986 -  0.00482   16294.479 -   0.0062
+K3Pu+F+R3         -6931.702   14579.404 - 0.000442   15062.569 -   0.0036   16295.063 -  0.00463
+TIM3+F+I+R3       -6924.954   14569.907 +    0.051   15060.323 -   0.0111   16295.151 -  0.00443
+TIM+F+I+R3        -6925.279   14570.558 -   0.0368   15060.973 -    0.008   16295.802 -   0.0032
+GTR+F+R3          -6924.955   14571.910 -   0.0187   15065.982 - 0.000653   16301.947 - 0.000148
+TVM+F+I+R3        -6925.027   14572.055 -   0.0174   15066.127 - 0.000608   16302.091 - 0.000138
+TVM+F+R3          -6928.837   14577.674 -  0.00105   15068.089 - 0.000228   16302.918 - 9.12e-05
+GTR+F+I+R3        -6922.533   14569.066 +   0.0776   15066.816 - 0.000431   16303.895 -  5.6e-05
+GTR+F+R4          -6924.764   14575.529 -  0.00307   15076.978 - 2.67e-06   16315.150 - 2.01e-07
+TPM2+R3           -6952.743   14615.486 - 6.45e-12   15087.935 - 1.12e-08   16316.769 - 8.96e-08
+GTR+F+I+R4        -6922.579   14573.157 -     0.01   15078.328 - 1.36e-06   16317.571 -    6e-08
+TPM2+I+R3         -6950.387   14612.775 -  2.5e-11   15088.775 - 7.34e-09   16318.849 - 3.17e-08
+TIM2e+R3          -6952.751   14617.502 - 2.36e-12   15093.502 - 6.91e-10   16323.577 - 2.98e-09
+GTR+F+I+R2        -6940.075   14600.150 - 1.38e-08   15090.565 -    3e-09   16325.394 -  1.2e-09
+TIM2e+I+R3        -6950.346   14614.691 -  9.6e-12   15094.264 - 4.72e-10   16325.558 - 1.11e-09
+TVMe+R3           -6952.485   14618.970 - 1.13e-12   15098.542 - 5.56e-11   16329.837 -  1.3e-10
+TVMe+I+R3         -6950.229   14616.459 - 3.97e-12   15099.624 - 3.23e-11   16332.118 - 4.16e-11
+SYM+R3            -6952.481   14620.962 - 4.18e-13   15104.128 -  3.4e-12   16336.622 - 4.38e-12
+SYM+I+R3          -6950.128   14618.255 - 1.62e-12   15105.035 - 2.16e-12   16338.707 - 1.54e-12
+K2P+R3            -6968.255   14644.511 - 3.22e-18   15113.429 - 3.25e-14   16341.001 -  4.9e-13
+K2P+I+R3          -6965.935   14641.869 -  1.2e-17   15114.318 - 2.09e-14   16343.151 - 1.67e-13
+K3P+R3            -6968.030   14646.060 - 1.48e-18   15118.509 - 2.56e-15   16347.343 - 2.06e-14
+TPM3+R3           -6968.051   14646.103 - 1.45e-18   15118.552 - 2.51e-15   16347.385 - 2.01e-14
+TNe+R3            -6968.169   14646.337 - 1.29e-18   15118.786 - 2.23e-15   16347.620 - 1.79e-14
+K3P+I+R3          -6965.682   14643.363 - 5.71e-18   15119.363 - 1.67e-15   16349.438 - 7.22e-15
+TPM3+I+R3         -6965.764   14643.529 - 5.25e-18   15119.529 - 1.54e-15   16349.603 - 6.65e-15
+TNe+I+R3          -6965.796   14643.591 - 5.09e-18   15119.591 - 1.49e-15   16349.666 - 6.44e-15
+TIM3e+R3          -6967.901   14647.803 -  6.2e-19   15123.803 - 1.82e-16   16353.877 - 7.84e-16
+TIMe+R3           -6967.948   14647.897 - 5.92e-19   15123.897 - 1.73e-16   16353.971 - 7.48e-16
+TIMe+I+R3         -6965.555   14645.111 - 2.38e-18   15124.683 - 1.17e-16   16355.978 - 2.74e-16
+TIM3e+I+R3        -6965.611   14645.221 - 2.25e-18   15124.793 - 1.11e-16   16356.088 -  2.6e-16
+GTR+F+R2          -6961.468   14640.936 - 1.92e-17   15127.716 - 2.57e-17   16361.388 - 1.83e-17
+GTR+F+I+G4        -6976.564   14671.127 - 5.34e-24   15157.907 - 7.14e-24   16391.579 -  5.1e-24
+GTR+F+G4          -7000.467   14716.933 - 6.04e-34   15200.099 - 4.92e-33   16432.593 - 6.33e-33
+GTR+F+I           -7199.621   15115.241 - 1.95e-120   15598.407 - 1.59e-119   16830.901 - 2.04e-119
+JC+R3             -7484.688   15675.375 - 4.55e-242   16140.783 - 2.66e-237   17367.073 - 7.62e-236
+F81+F+R3          -7475.947   15663.894 - 1.42e-239   16139.894 - 4.15e-237   17369.969 - 1.79e-236
+JC+I+R3           -7482.872   15673.744 - 1.03e-241   16142.662 - 1.04e-237   17370.234 - 1.57e-236
+F81+F+I+R3        -7474.356   15662.712 - 2.56e-239   16142.284 - 1.26e-237   17373.579 - 2.95e-237
+GTR+F             -7622.365   15958.729 - 1.34e-303   16438.301 - 6.6e-302   17669.596 - 1.55e-301
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: HKY+F+I+R3
+
+Rate parameter R:
+
+  A-C: 1.0000
+  A-G: 11.0290
+  A-T: 1.0000
+  C-G: 1.0000
+  C-T: 11.0290
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.3134
+  pi(C) = 0.2258
+  pi(G) = 0.1545
+  pi(T) = 0.3062
+
+Rate matrix Q:
+
+  A   -0.7233   0.07305    0.5512   0.09904
+  C    0.1014    -1.244   0.04997     1.092
+  G     1.118   0.07305     -1.29   0.09904
+  T    0.1014    0.8057   0.04997   -0.9571
+
+Model of rate heterogeneity: Invar+FreeRate with 3 categories
+Proportion of invariable sites: 0.3549
+Site proportion and rates:  (0.5182,0.5212) (0.1034,4.136) (0.02355,12.83)
+
+ Category  Relative_rate  Proportion
+  0         0              0.3549
+  1         0.5212         0.5182
+  2         4.136          0.1034
+  3         12.83          0.02355
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -6900.2107 (s.e. 339.7111)
+Unconstrained log-likelihood (without tree): -3485.3078
+Number of free parameters (#branches + #model parameters): 358
+Akaike information criterion (AIC) score: 14516.4214
+Corrected Akaike information criterion (AICc) score: 14999.5869
+Bayesian information criterion (BIC) score: 16232.0807
+
+Total tree length (sum of branch lengths): 1.3526
+Sum of internal branch lengths: 0.6894 (50.9694% of tree length)
+
+WARNING: 49 near-zero internal branches (<0.0011) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Thunnus_orientalis_JN631171.1' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--Thunnus_orientalis_JN631171.1
+|
+|                                                           +--Thunnus_orientalis_JN631172.1
+|                                                        +**| (0/51)
+|                                                        |  |     +**Thunnus_orientalis_JN631193.1
+|                                                        |  |  +--| (95.7/100)
+|                                                        |  |  |  +--Thunnus_orientalis_JN631206.1
+|                                                        |  +--| (68.8/58)
+|                                                        |     +--Thunnus_orientalis_JN631221.1
+|                                                     +--| (92.1/57)
+|                                                     |  |        +**Thunnus_orientalis_JN631181.1
+|                                                     |  |     +**| (0/83)
+|                                                     |  |     |  +--Thunnus_orientalis_JN631242.1
+|                                                     |  |  +--| (84.4/95)
+|                                                     |  |  |  +--Thunnus_orientalis_JN631250.1
+|                                                     |  +--| (78.8/80)
+|                                                     |     |     +--Thunnus_orientalis_JN631202.1
+|                                                     |     |  +--| (92.8/100)
+|                                                     |     |  |  +--Thunnus_orientalis_JN631222.1
+|                                                     |     +**| (67.2/82)
+|                                                     |        +--Thunnus_orientalis_JN631220.1
+|                                                  +**| (0/37)
+|                                                  |  |        +--Thunnus_orientalis_JN631174.1
+|                                                  |  |     +**| (0/75)
+|                                                  |  |     |  |                                           +**Thunnus_thynnus_MH626332.1
+|                                                  |  |     |  |                                        +**| (0/68)
+|                                                  |  |     |  |                                        |  |                                   +**Thunnus_thynnus_MH626333.1
+|                                                  |  |     |  |                                        |  |                                +--| (95.4/100)
+|                                                  |  |     |  |                                        |  |                                |  +--Thunnus_thynnus_MH626341.1
+|                                                  |  |     |  |                                        |  |                             +**| (0/16)
+|                                                  |  |     |  |                                        |  |                             |  |        +**Thunnus_thynnus_MH626337.1
+|                                                  |  |     |  |                                        |  |                             |  |     +--| (82.5/100)
+|                                                  |  |     |  |                                        |  |                             |  |     |  +--Thunnus_thynnus_MH626348.1
+|                                                  |  |     |  |                                        |  |                             |  |  +**| (0/67)
+|                                                  |  |     |  |                                        |  |                             |  |  |  +**Thunnus_thynnus_MH626350.1
+|                                                  |  |     |  |                                        |  |                             |  +--| (95.3/100)
+|                                                  |  |     |  |                                        |  |                             |     +--Thunnus_thynnus_MH626381.1
+|                                                  |  |     |  |                                        |  |                          +**| (0/5)
+|                                                  |  |     |  |                                        |  |                          |  |  +--Thunnus_thynnus_MH626366.1
+|                                                  |  |     |  |                                        |  |                          |  +**| (0/17)
+|                                                  |  |     |  |                                        |  |                          |     +--Thunnus_thynnus_MH626395.1
+|                                                  |  |     |  |                                        |  |                       +**| (0/10)
+|                                                  |  |     |  |                                        |  |                       |  +--Thunnus_thynnus_MH626370.1
+|                                                  |  |     |  |                                        |  |                    +--| (84.8/69)
+|                                                  |  |     |  |                                        |  |                    |  |     +--Thunnus_thynnus_MH626347.1
+|                                                  |  |     |  |                                        |  |                    |  |  +--| (90.9/98)
+|                                                  |  |     |  |                                        |  |                    |  |  |  |  +**Thunnus_thynnus_AY302574
+|                                                  |  |     |  |                                        |  |                    |  |  |  +--| (78.9/99)
+|                                                  |  |     |  |                                        |  |                    |  |  |     +**Thunnus_thynnus_NC_004901
+|                                                  |  |     |  |                                        |  |                    |  +--| (91.8/100)
+|                                                  |  |     |  |                                        |  |                    |     |           +--Thunnus_thynnus_MH626364.1
+|                                                  |  |     |  |                                        |  |                    |     |        +--| (89.6/99)
+|                                                  |  |     |  |                                        |  |                    |     |        |  +--Thunnus_thynnus_MH626386.1
+|                                                  |  |     |  |                                        |  |                    |     |     +**| (0/28)
+|                                                  |  |     |  |                                        |  |                    |     |     |  +--Thunnus_thynnus_MH626382.1
+|                                                  |  |     |  |                                        |  |                    |     |  +--| (91.1/55)
+|                                                  |  |     |  |                                        |  |                    |     |  |  +**Thunnus_thynnus_MH626385.1
+|                                                  |  |     |  |                                        |  |                    |     +**| (0/34)
+|                                                  |  |     |  |                                        |  |                    |        +**Thunnus_thynnus_MH626383.1
+|                                                  |  |     |  |                                        |  |                 +**| (0/13)
+|                                                  |  |     |  |                                        |  |                 |  +--Thunnus_thynnus_MH626372.1
+|                                                  |  |     |  |                                        |  |              +--| (90.8/73)
+|                                                  |  |     |  |                                        |  |              |  |              +**Thunnus_thynnus_MH626334.1
+|                                                  |  |     |  |                                        |  |              |  |           +--| (81.5/66)
+|                                                  |  |     |  |                                        |  |              |  |           |  |     +--Thunnus_thynnus_MH626338.1
+|                                                  |  |     |  |                                        |  |              |  |           |  |  +**| (0/24)
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |                 +--Thunnus_thynnus_MH626345.1
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |              +**| (0/51)
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |              |  +--Thunnus_thynnus_MH626349.1
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |           +**| (0/69)
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |           |  +**Thunnus_thynnus_MH626357.1
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |        +**| (73.3/91)
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |        |  +--Thunnus_thynnus_MH626353.1
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |     +--| (98.1/100)
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |     |  +--Thunnus_thynnus_MH626346.1
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |  +--| (85.5/72)
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  |  |  +**Thunnus_thynnus_MH626355.1
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |  +**| (0/18)
+|                                                  |  |     |  |                                        |  |              |  |           |  |  |     +--Thunnus_thynnus_MH626356.1
+|                                                  |  |     |  |                                        |  |              |  |           |  +--| (84.3/70)
+|                                                  |  |     |  |                                        |  |              |  |           |     +--Thunnus_thynnus_MH626361.1
+|                                                  |  |     |  |                                        |  |              |  |        +--| (99.5/100)
+|                                                  |  |     |  |                                        |  |              |  |        |  +**Thunnus_thynnus_MH626354.1
+|                                                  |  |     |  |                                        |  |              |  |     +**| (0/32)
+|                                                  |  |     |  |                                        |  |              |  |     |  |     +--Thunnus_thynnus_MH626335.1
+|                                                  |  |     |  |                                        |  |              |  |     |  |  +--| (77.3/89)
+|                                                  |  |     |  |                                        |  |              |  |     |  |  |  +--Thunnus_thynnus_MH626340.1
+|                                                  |  |     |  |                                        |  |              |  |     |  +--| (12/63)
+|                                                  |  |     |  |                                        |  |              |  |     |     +--Thunnus_thynnus_MH626362.1
+|                                                  |  |     |  |                                        |  |              |  |  +**| (0/8)
+|                                                  |  |     |  |                                        |  |              |  |  |  |           +**Thunnus_thynnus_MH626336.1
+|                                                  |  |     |  |                                        |  |              |  |  |  |        +--| (85.7/100)
+|                                                  |  |     |  |                                        |  |              |  |  |  |        |  |  +--Thunnus_thynnus_MH626343.1
+|                                                  |  |     |  |                                        |  |              |  |  |  |        |  +**| (0/61)
+|                                                  |  |     |  |                                        |  |              |  |  |  |        |     +--Thunnus_thynnus_MH626377.1
+|                                                  |  |     |  |                                        |  |              |  |  |  |     +--| (85.4/100)
+|                                                  |  |     |  |                                        |  |              |  |  |  |     |  +**Thunnus_thynnus_MH626365.1
+|                                                  |  |     |  |                                        |  |              |  |  |  |  +--| (87.2/99)
+|                                                  |  |     |  |                                        |  |              |  |  |  |  |  +**Thunnus_thynnus_MH626344.1
+|                                                  |  |     |  |                                        |  |              |  |  |  +--| (76/96)
+|                                                  |  |     |  |                                        |  |              |  |  |     +--Thunnus_thynnus_MH626374.1
+|                                                  |  |     |  |                                        |  |              |  +**| (0/9)
+|                                                  |  |     |  |                                        |  |              |     |                 +--Thunnus_thynnus_MH626339.1
+|                                                  |  |     |  |                                        |  |              |     |              +--| (80.1/100)
+|                                                  |  |     |  |                                        |  |              |     |              |  |  +**Thunnus_thynnus_MH626388.1
+|                                                  |  |     |  |                                        |  |              |     |              |  +**| (0/63)
+|                                                  |  |     |  |                                        |  |              |     |              |     +--Thunnus_thynnus_MH626389.1
+|                                                  |  |     |  |                                        |  |              |     |           +**| (0/85)
+|                                                  |  |     |  |                                        |  |              |     |           |  +--Thunnus_thynnus_MH626387.1
+|                                                  |  |     |  |                                        |  |              |     |        +--| (81.6/99)
+|                                                  |  |     |  |                                        |  |              |     |        |  +--Thunnus_thynnus_MH626390.1
+|                                                  |  |     |  |                                        |  |              |     |     +--| (83.2/97)
+|                                                  |  |     |  |                                        |  |              |     |     |  +--Thunnus_thynnus_MH626359.1
+|                                                  |  |     |  |                                        |  |              |     |  +--| (77/81)
+|                                                  |  |     |  |                                        |  |              |     |  |  |     +**Thunnus_thynnus_MH626363.1
+|                                                  |  |     |  |                                        |  |              |     |  |  |  +**| (0/37)
+|                                                  |  |     |  |                                        |  |              |     |  |  |  |  |     +--Thunnus_thynnus_MH626368.1
+|                                                  |  |     |  |                                        |  |              |     |  |  |  |  |  +--| (86/65)
+|                                                  |  |     |  |                                        |  |              |     |  |  |  |  |  |  +**Thunnus_thynnus_MH626375.1
+|                                                  |  |     |  |                                        |  |              |     |  |  |  |  +**| (0/18)
+|                                                  |  |     |  |                                        |  |              |     |  |  |  |     |  +**Thunnus_thynnus_MH626392.1
+|                                                  |  |     |  |                                        |  |              |     |  |  |  |     +--| (31.8/50)
+|                                                  |  |     |  |                                        |  |              |     |  |  |  |        +--Thunnus_thynnus_MH626393.1
+|                                                  |  |     |  |                                        |  |              |     |  |  +--| (79.2/90)
+|                                                  |  |     |  |                                        |  |              |     |  |     +--Thunnus_thynnus_MH626391.1
+|                                                  |  |     |  |                                        |  |              |     +**| (0/4)
+|                                                  |  |     |  |                                        |  |              |        +--Thunnus_thynnus_AB097669
+|                                                  |  |     |  |                                        |  |           +**| (0/38)
+|                                                  |  |     |  |                                        |  |           |  |     +--Thunnus_thynnus_MH626360.1
+|                                                  |  |     |  |                                        |  |           |  |  +--| (28.5/64)
+|                                                  |  |     |  |                                        |  |           |  |  |  +--Thunnus_thynnus_MH626394.1
+|                                                  |  |     |  |                                        |  |           |  +**| (0/58)
+|                                                  |  |     |  |                                        |  |           |     +--Thunnus_thynnus_JN086149
+|                                                  |  |     |  |                                        |  |        +--| (81.4/80)
+|                                                  |  |     |  |                                        |  |        |  +--Thunnus_thynnus_MH626358.1
+|                                                  |  |     |  |                                        |  |     +**| (0/43)
+|                                                  |  |     |  |                                        |  |     |  |  +**Thunnus_thynnus_MH626342.1
+|                                                  |  |     |  |                                        |  |     |  +--| (99.5/100)
+|                                                  |  |     |  |                                        |  |     |     |  +--Thunnus_thynnus_MH626373.1
+|                                                  |  |     |  |                                        |  |     |     +--| (78.2/100)
+|                                                  |  |     |  |                                        |  |     |        +--Thunnus_thynnus_MH626398.1
+|                                                  |  |     |  |                                        |  |  +--| (92.7/89)
+|                                                  |  |     |  |                                        |  |  |  |  +--Thunnus_thynnus_MH626352.1
+|                                                  |  |     |  |                                        |  |  |  +--| (97.6/100)
+|                                                  |  |     |  |                                        |  |  |     +**Thunnus_thynnus_MH626401.1
+|                                                  |  |     |  |                                        |  +--| (81/88)
+|                                                  |  |     |  |                                        |     |     +**Thunnus_thynnus_GU256522
+|                                                  |  |     |  |                                        |     |  +**| (0/64)
+|                                                  |  |     |  |                                        |     |  |  +**Thunnus_thynnus_NC_014052
+|                                                  |  |     |  |                                        |     +--| (98.3/100)
+|                                                  |  |     |  |                                        |        +---Thunnus_thynnus_KF906720
+|                                                  |  |     |  |                              +---------| (98.8/100)
+|                                                  |  |     |  |                              |         +--Thunnus_thynnus_MH626369.1
+|                                                  |  |     |  |      +-----------------------| (100/100)
+|                                                  |  |     |  |      |                       |                    +**Thunnus_maccoyii_GU256523
+|                                                  |  |     |  |      |                       |           +--------| (95.1/100)
+|                                                  |  |     |  |      |                       |           |        |  +--Thunnus_maccoyii_KF925362
+|                                                  |  |     |  |      |                       |           |        +**| (0/46)
+|                                                  |  |     |  |      |                       |           |           +**Thunnus_maccoyii_NC_014101
+|                                                  |  |     |  |      |                       |        +--| (87.4/96)
+|                                                  |  |     |  |      |                       |        |  +**Thunnus_maccoyii_JN086150
+|                                                  |  |     |  |      |                       |     +--| (76.4/95)
+|                                                  |  |     |  |      |                       |     |  |              +**Thunnus_obesus_GU256525
+|                                                  |  |     |  |      |                       |     |  |           +--| (91.8/100)
+|                                                  |  |     |  |      |                       |     |  |           |  |  +**Thunnus_obesus_KY400011
+|                                                  |  |     |  |      |                       |     |  |           |  +**| (0/51)
+|                                                  |  |     |  |      |                       |     |  |           |     +**Thunnus_obesus_NC_014059
+|                                                  |  |     |  |      |                       |     |  |        +--| (98.9/100)
+|                                                  |  |     |  |      |                       |     |  |        |  +--Thunnus_obesus_JN086152
+|                                                  |  |     |  |      |                       |     |  |     +--| (48.7/91)
+|                                                  |  |     |  |      |                       |     |  |     |  |     +**Thunnus_albacares_GU256528
+|                                                  |  |     |  |      |                       |     |  |     |  |  +--| (99.1/100)
+|                                                  |  |     |  |      |                       |     |  |     |  |  |  +**Thunnus_albacares_NC_014061
+|                                                  |  |     |  |      |                       |     |  |     |  +--| (74.7/100)
+|                                                  |  |     |  |      |                       |     |  |     |     +--Thunnus_albacares_JN086153
+|                                                  |  |     |  |      |                       |     |  |  +--| (22.3/72)
+|                                                  |  |     |  |      |                       |     |  |  |  +--Thunnus_albacares_KT724724
+|                                                  |  |     |  |      |                       |     |  +--| (64.6/90)
+|                                                  |  |     |  |      |                       |     |     |  +--Thunnus_albacares_KM588080
+|                                                  |  |     |  |      |                       |     |     +--| (92.9/99)
+|                                                  |  |     |  |      |                       |     |        +---Thunnus_albacares_KP259550
+|                                                  |  |     |  |      |                       +-----| (94.5/99)
+|                                                  |  |     |  |      |                             |             +**Thunnus_tonggol_HQ425780
+|                                                  |  |     |  |      |                             |          +**| (0/92)
+|                                                  |  |     |  |      |                             |          |  +**Thunnus_tonggol_NC_020673
+|                                                  |  |     |  |      |                             |       +--| (92.8/100)
+|                                                  |  |     |  |      |                             |       |  +**Thunnus_tonggol_JN086154
+|                                                  |  |     |  |      |                             |  +----| (98.4/100)
+|                                                  |  |     |  |      |                             |  |    |  +--Thunnus_tonggol_MW232430
+|                                                  |  |     |  |      |                             |  |    +--| (17.7/97)
+|                                                  |  |     |  |      |                             |  |       +--Thunnus_tonggol_MW232431
+|                                                  |  |     |  |      |                             +--| (88/100)
+|                                                  |  |     |  |      |                                |         +**Thunnus_atlanticus_KM405517
+|                                                  |  |     |  |      |                                |      +--| (88.5/100)
+|                                                  |  |     |  |      |                                |      |  +**Thunnus_atlanticus_NC_025519
+|                                                  |  |     |  |      |                                |   +--| (87.4/100)
+|                                                  |  |     |  |      |                                |   |  +--Thunnus_atlanticus_KU955343
+|                                                  |  |     |  |      |                                +---| (97.5/100)
+|                                                  |  |     |  |      |                                    +---Thunnus_atlanticus_KU955344
+|                                                  |  |     |  +------| (97.6/100)
+|                                                  |  |     |         |            +**Thunnus_alalunga_AB101291
+|                                                  |  |     |         |        +---| (98.8/100)
+|                                                  |  |     |         |        |   +**Thunnus_alalunga_NC_005317
+|                                                  |  |     |         |     +--| (32.7/89)
+|                                                  |  |     |         |     |  +--Thunnus_alalunga_JN086151
+|                                                  |  |     |         |  +--| (76/98)
+|                                                  |  |     |         |  |  +--------------Thunnus_alalunga_GU256526
+|                                                  |  |     |         +--| (84.3/99)
+|                                                  |  |     |            +--Thunnus_alalunga_KP259549
+|                                                  |  |  +--| (90.5/95)
+|                                                  |  |  |  |  +--Thunnus_orientalis_JN631212.1
+|                                                  |  |  |  +--| (97.7/100)
+|                                                  |  |  |     |  +--Thunnus_orientalis_JN631243.1
+|                                                  |  |  |     +--| (75.3/100)
+|                                                  |  |  |        +--Thunnus_orientalis_JN631244.1
+|                                                  |  +**| (61.6/44)
+|                                                  |     +--Thunnus_orientalis_JN631208.1
+|                                               +--| (83.6/67)
+|                                               |  |           +--Thunnus_orientalis_JN631179.1
+|                                               |  |        +--| (79.3/99)
+|                                               |  |        |  |     +--Thunnus_orientalis_JN631219.1
+|                                               |  |        |  |  +--| (56.8/100)
+|                                               |  |        |  |  |  |  +--Thunnus_orientalis_JN631247.1
+|                                               |  |        |  |  |  +--| (89.6/100)
+|                                               |  |        |  |  |     +**Thunnus_orientalis_JN631249.1
+|                                               |  |        |  +--| (89.8/100)
+|                                               |  |        |     +--Thunnus_orientalis_JN631235.1
+|                                               |  |     +--| (91.3/100)
+|                                               |  |     |  +--Thunnus_orientalis_JN631239.1
+|                                               |  |  +**| (65/57)
+|                                               |  |  |  +--Thunnus_orientalis_JN631241.1
+|                                               |  +--| (78.7/43)
+|                                               |     +--Thunnus_orientalis_JN631238.1
+|                                            +--| (84.3/57)
+|                                            |  |     +--Thunnus_orientalis_JN631183.1
+|                                            |  |  +--| (96.5/100)
+|                                            |  |  |  +--Thunnus_orientalis_JN631197.1
+|                                            |  +--| (96.5/100)
+|                                            |     |  +--Thunnus_orientalis_JN631184.1
+|                                            |     +**| (0/84)
+|                                            |        +--Thunnus_orientalis_JN631226.1
+|                                         +**| (71.6/57)
+|                                         |  |              +--Thunnus_orientalis_JN631173.1
+|                                         |  |           +--| (76.2/100)
+|                                         |  |           |  +--Thunnus_orientalis_JN631196.1
+|                                         |  |        +--| (99.1/100)
+|                                         |  |        |  +--Thunnus_orientalis_JN631233.1
+|                                         |  |     +--| (64.5/70)
+|                                         |  |     |  |  +--Thunnus_orientalis_JN631192.1
+|                                         |  |     |  +--| (94.4/100)
+|                                         |  |     |     |     +**Thunnus_orientalis_JN631205.1
+|                                         |  |     |     |  +--| (91.1/100)
+|                                         |  |     |     |  |  +**Thunnus_orientalis_JN631209.1
+|                                         |  |     |     +--| (87.2/100)
+|                                         |  |     |        +--Thunnus_orientalis_JN631240.1
+|                                         |  |  +--| (19.2/52)
+|                                         |  |  |  |  +--Thunnus_orientalis_JN631186.1
+|                                         |  |  |  +--| (83.7/92)
+|                                         |  |  |     +--Thunnus_orientalis_JN631190.1
+|                                         |  +--| (77.4/64)
+|                                         |     |     +--Thunnus_orientalis_JN631182.1
+|                                         |     |  +--| (75.8/100)
+|                                         |     |  |  +--Thunnus_orientalis_JN631200.1
+|                                         |     +--| (95.6/100)
+|                                         |        |  +--Thunnus_orientalis_JN631185.1
+|                                         |        +--| (82.3/100)
+|                                         |           +--Thunnus_orientalis_JN631199.1
+|                                      +--| (77.9/94)
+|                                      |  +--Thunnus_orientalis_JN631224.1
+|                                   +--| (85.4/98)
+|                                   |  |        +--Thunnus_orientalis_JN631178.1
+|                                   |  |     +**| (0/88)
+|                                   |  |     |  |  +--Thunnus_orientalis_JN631215.1
+|                                   |  |     |  +**| (0/61)
+|                                   |  |     |     +**Thunnus_orientalis_JN631232.1
+|                                   |  |  +--| (92.2/99)
+|                                   |  |  |  +--Thunnus_orientalis_JN631225.1
+|                                   |  +--| (93/100)
+|                                   |     |     +--Thunnus_orientalis_JN631211.1
+|                                   |     |  +--| (86.6/100)
+|                                   |     |  |  +--Thunnus_orientalis_JN631217.1
+|                                   |     +--| (53.6/93)
+|                                   |        +--Thunnus_orientalis_JN631228.1
+|                                +--| (72.9/90)
+|                                |  |        +**Thunnus_orientalis_JN631191.1
+|                                |  |     +**| (0/73)
+|                                |  |     |  +--Thunnus_orientalis_JN631218.1
+|                                |  |  +--| (76.6/98)
+|                                |  |  |  +--Thunnus_orientalis_JN631246.1
+|                                |  +--| (79.8/91)
+|                                |     |  +--Thunnus_orientalis_JN631195.1
+|                                |     +--| (63.8/92)
+|                                |        +**Thunnus_orientalis_JN631216.1
+|                             +--| (80.8/75)
+|                             |  +--Thunnus_orientalis_JN631180.1
+|                          +**| (0/54)
+|                          |  |  +**Thunnus_orientalis_JN631187.1
+|                          |  +--| (99.8/100)
+|                          |     +--Thunnus_orientalis_JN631188.1
+|                       +--| (75.4/75)
+|                       |  |           +--Thunnus_orientalis_JN631177.1
+|                       |  |        +**| (0/84)
+|                       |  |        |  +--Thunnus_orientalis_JN631194.1
+|                       |  |     +--| (88.9/89)
+|                       |  |     |  +--Thunnus_orientalis_JN631245.1
+|                       |  |  +**| (0/80)
+|                       |  |  |  |  +--Thunnus_orientalis_JN631189.1
+|                       |  |  |  +--| (87.5/97)
+|                       |  |  |     +--Thunnus_orientalis_JN631237.1
+|                       |  +--| (85.2/64)
+|                       |     +--Thunnus_orientalis_JN631223.1
+|                    +--| (76.9/87)
+|                    |  +--Thunnus_orientalis_JN631234.1
+|                 +**| (0/75)
+|                 |  |           +**Thunnus_orientalis_JN631201.1
+|                 |  |        +--| (93.8/98)
+|                 |  |        |  |             +**Thunnus_orientalis_GU256524
+|                 |  |        |  +-------------| (100/100)
+|                 |  |        |                +--Thunnus_orientalis_KF906721
+|                 |  |     +--| (92.5/96)
+|                 |  |     |  +--Thunnus_orientalis_JN631207.1
+|                 |  |  +**| (0/63)
+|                 |  |  |  |  +--Thunnus_orientalis_JN631227.1
+|                 |  |  |  +--| (26.9/65)
+|                 |  |  |     +--Thunnus_orientalis_JN631230.1
+|                 |  +--| (72.7/80)
+|                 |     +--Thunnus_orientalis_NC_008455
+|              +--| (59.6/63)
+|              |  |     +**Thunnus_orientalis_JN631198.1
+|              |  |  +--| (87.5/100)
+|              |  |  |  +**Thunnus_orientalis_JN631229.1
+|              |  +--| (83.7/66)
+|              |     +--Thunnus_orientalis_JN631210.1
+|           +**| (0/91)
+|           |  +--Thunnus_orientalis_JN631248.1
+|        +--| (75.5/95)
+|        |  |     +**Thunnus_orientalis_JN631203.1
+|        |  |  +--| (93.9/100)
+|        |  |  |  +**Thunnus_orientalis_JN631204.1
+|        |  +--| (89.3/99)
+|        |     +--Thunnus_orientalis_JN631231.1
+|     +--| (89.4/100)
+|     |  |  +--Thunnus_orientalis_JN631214.1
+|     |  +--| (76.5/98)
+|     |     +--Thunnus_orientalis_JN631236.1
+|  +--| (88.2/100)
+|  |  +--Thunnus_orientalis_JN631213.1
++**| (0/91)
+|  +--Thunnus_orientalis_JN631175.1
+|
++--Thunnus_orientalis_JN631176.1
+
+Tree in newick format:
+
+(Thunnus_orientalis_JN631171.1:0.0048778902,((((((((((((((((((((Thunnus_orientalis_JN631172.1:0.0097538822,((Thunnus_orientalis_JN631193.1:0.0010936033,Thunnus_orientalis_JN631206.1:0.0025606738)95.7/100:0.0069341745,Thunnus_orientalis_JN631221.1:0.0146431008)68.8/58:0.0017830492)0/51:0.0000021098,(((Thunnus_orientalis_JN631181.1:0.0000010011,Thunnus_orientalis_JN631242.1:0.0023667254)0/83:0.0000029652,Thunnus_orientalis_JN631250.1:0.0060282995)84.4/95:0.0011887784,((Thunnus_orientalis_JN631202.1:0.0023356752,Thunnus_orientalis_JN631222.1:0.0011974746)92.8/100:0.0052388927,Thunnus_orientalis_JN631220.1:0.0140844861)67.2/82:0.0008811815)78.8/80:0.0012021179)92.1/57:0.0023836203,(((Thunnus_orientalis_JN631174.1:0.0061131299,((((Thunnus_thynnus_MH626332.1:0.0000010011,((((((((((((Thunnus_thynnus_MH626333.1:0.0000010011,Thunnus_thynnus_MH626341.1:0.0024317065)95.4/100:0.0036635887,(((Thunnus_thynnus_MH626337.1:0.0000010011,Thunnus_thynnus_MH626348.1:0.0024356612)82.5/100:0.0012143472,Thunnus_thynnus_MH626350.1:0.0000010011)0/67:0.0000010011,Thunnus_thynnus_MH626381.1:0.0024427340)95.3/100:0.0036731007)0/16:0.0000025691,(Thunnus_thynnus_MH626366.1:0.0024306738,Thunnus_thynnus_MH626395.1:0.0062050658)0/17:0.0000022491)0/5:0.0000028558,Thunnus_thynnus_MH626370.1:0.0024330723)0/10:0.0000024384,((Thunnus_thynnus_MH626347.1:0.0011909012,(Thunnus_thynnus_AY302574:0.0000010011,Thunnus_thynnus_NC_004901:0.0000010011)78.9/99:0.0012045880)90.9/98:0.0024205653,((((Thunnus_thynnus_MH626364.1:0.0023981620,Thunnus_thynnus_MH626386.1:0.0012302432)89.6/99:0.0024035806,Thunnus_thynnus_MH626382.1:0.0012019070)0/28:0.0000021474,Thunnus_thynnus_MH626385.1:0.0000024845)91.1/55:0.0012015309,Thunnus_thynnus_MH626383.1:0.0000021663)0/34:0.0000028847)91.8/100:0.0024252946)84.8/69:0.0012062214,Thunnus_thynnus_MH626372.1:0.0036446619)0/13:0.0000027545,(((((Thunnus_thynnus_MH626334.1:0.0000020998,((Thunnus_thynnus_MH626338.1:0.0011886331,((((((Thunnus_thynnus_MH626345.1:0.0011864800,Thunnus_thynnus_MH626349.1:0.0011871195)0/51:0.0000010011,Thunnus_thynnus_MH626357.1:0.0000010011)0/69:0.0000020777,Thunnus_thynnus_MH626353.1:0.0023930643)73.3/91:0.0011178036,Thunnus_thynnus_MH626346.1:0.0012753729)98.1/100:0.0062269219,Thunnus_thynnus_MH626355.1:0.0000010011)85.5/72:0.0011913664,Thunnus_thynnus_MH626356.1:0.0011885750)0/18:0.0000010011)0/24:0.0000020820,Thunnus_thynnus_MH626361.1:0.0023943280)84.3/70:0.0011938970)81.5/66:0.0011964408,Thunnus_thynnus_MH626354.1:0.0000021043)99.5/100:0.0073852003,((Thunnus_thynnus_MH626335.1:0.0024556875,Thunnus_thynnus_MH626340.1:0.0024278627)77.3/89:0.0012114763,Thunnus_thynnus_MH626362.1:0.0049691834)12/63:0.0011936434)0/32:0.0000028501,((((Thunnus_thynnus_MH626336.1:0.0000010011,(Thunnus_thynnus_MH626343.1:0.0012092277,Thunnus_thynnus_MH626377.1:0.0012133696)0/61:0.0000010011)85.7/100:0.0012125167,Thunnus_thynnus_MH626365.1:0.0000021062)85.4/100:0.0012096542,Thunnus_thynnus_MH626344.1:0.0000023075)87.2/99:0.0024346795,Thunnus_thynnus_MH626374.1:0.0049119445)76/96:0.0012108511)0/8:0.0000028673,((((((Thunnus_thynnus_MH626339.1:0.0011858527,(Thunnus_thynnus_MH626388.1:0.0000010011,Thunnus_thynnus_MH626389.1:0.0011867131)0/63:0.0000010011)80.1/100:0.0011925697,Thunnus_thynnus_MH626387.1:0.0012017374)0/85:0.0000024123,Thunnus_thynnus_MH626390.1:0.0048470595)81.6/99:0.0024696670,Thunnus_thynnus_MH626359.1:0.0113847780)83.2/97:0.0024018931,((Thunnus_thynnus_MH626363.1:0.0000010011,((Thunnus_thynnus_MH626368.1:0.0024179613,Thunnus_thynnus_MH626375.1:0.0000010011)86/65:0.0012026772,(Thunnus_thynnus_MH626392.1:0.0000021784,Thunnus_thynnus_MH626393.1:0.0024111184)31.8/50:0.0012055698)0/18:0.0000021379)0/37:0.0000021859,Thunnus_thynnus_MH626391.1:0.0087894861)79.2/90:0.0012139734)77/81:0.0012239764,Thunnus_thynnus_AB097669:0.0073969807)0/4:0.0000021829)0/9:0.0000020075)90.8/73:0.0012032189,((Thunnus_thynnus_MH626360.1:0.0037262359,Thunnus_thynnus_MH626394.1:0.0061272223)28.5/64:0.0012266661,Thunnus_thynnus_JN086149:0.0024248962)0/58:0.0000024767)0/38:0.0000027320,Thunnus_thynnus_MH626358.1:0.0024093473)81.4/80:0.0011905863,(Thunnus_thynnus_MH626342.1:0.0000026853,(Thunnus_thynnus_MH626373.1:0.0035880664,Thunnus_thynnus_MH626398.1:0.0011934484)78.2/100:0.0012248139)99.5/100:0.0073606703)0/43:0.0000020518,(Thunnus_thynnus_MH626352.1:0.0011956080,Thunnus_thynnus_MH626401.1:0.0000010011)97.6/100:0.0061075165)92.7/89:0.0048602880,((Thunnus_thynnus_GU256522:0.0000010011,Thunnus_thynnus_NC_014052:0.0000010011)0/64:0.0000010011,Thunnus_thynnus_KF906720:0.0170359002)98.3/100:0.0077872207)81/88:0.0024600076)0/68:0.0000023936,Thunnus_thynnus_MH626369.1:0.0011941678)98.8/100:0.0409135227,((((Thunnus_maccoyii_GU256523:0.0000010011,(Thunnus_maccoyii_KF925362:0.0044015960,Thunnus_maccoyii_NC_014101:0.0000022125)0/46:0.0000025015)95.1/100:0.0361221337,Thunnus_maccoyii_JN086150:0.0000023838)87.4/96:0.0035301543,(((((Thunnus_obesus_GU256525:0.0000010011,(Thunnus_obesus_KY400011:0.0000010011,Thunnus_obesus_NC_014059:0.0000010011)0/51:0.0000024367)91.8/100:0.0072826344,Thunnus_obesus_JN086152:0.0036999566)98.9/100:0.0121819278,((Thunnus_albacares_GU256528:0.0000010011,Thunnus_albacares_NC_014061:0.0000010011)99.1/100:0.0097726582,Thunnus_albacares_JN086153:0.0018559713)74.7/100:0.0022753827)48.7/91:0.0033964060,Thunnus_albacares_KT724724:0.0095331743)22.3/72:0.0060033161,(Thunnus_albacares_KM588080:0.0020393682,Thunnus_albacares_KP259550:0.0155852606)92.9/99:0.0091690475)64.6/90:0.0013836347)76.4/95:0.0044829644,((((Thunnus_tonggol_HQ425780:0.0000010011,Thunnus_tonggol_NC_020673:0.0000010011)0/92:0.0000010011,Thunnus_tonggol_JN086154:0.0000010011)92.8/100:0.0148497295,(Thunnus_tonggol_MW232430:0.0034362842,Thunnus_tonggol_MW232431:0.0117186380)17.7/97:0.0020797250)98.4/100:0.0203537593,(((Thunnus_atlanticus_KM405517:0.0000010011,Thunnus_atlanticus_NC_025519:0.0000010011)88.5/100:0.0037401872,Thunnus_atlanticus_KU955343:0.0050517989)87.4/100:0.0048815136,Thunnus_atlanticus_KU955344:0.0188413444)97.5/100:0.0176934772)88/100:0.0083578412)94.5/99:0.0256818042)100/100:0.0960225461,((((Thunnus_alalunga_AB101291:0.0000010011,Thunnus_alalunga_NC_005317:0.0000010011)98.8/100:0.0188048420,Thunnus_alalunga_JN086151:0.0104130815)32.7/89:0.0101030936,Thunnus_alalunga_GU256526:0.0582114534)76/98:0.0043481766,Thunnus_alalunga_KP259549:0.0122009437)84.3/99:0.0123655658)97.6/100:0.0287073999)0/75:0.0000020818,(Thunnus_orientalis_JN631212.1:0.0011922955,(Thunnus_orientalis_JN631243.1:0.0011804101,Thunnus_orientalis_JN631244.1:0.0011988430)75.3/100:0.0011663434)97.7/100:0.0049951971)90.5/95:0.0042335017,Thunnus_orientalis_JN631208.1:0.0107555603)61.6/44:0.0006280294)0/37:0.0000025310,((((Thunnus_orientalis_JN631179.1:0.0093864425,((Thunnus_orientalis_JN631219.1:0.0028716878,(Thunnus_orientalis_JN631247.1:0.0011860972,Thunnus_orientalis_JN631249.1:0.0000010011)89.6/100:0.0031185111)56.8/100:0.0011525157,Thunnus_orientalis_JN631235.1:0.0056919269)89.8/100:0.0050778741)79.3/99:0.0023658296,Thunnus_orientalis_JN631239.1:0.0054488055)91.3/100:0.0038625550,Thunnus_orientalis_JN631241.1:0.0090423077)65/57:0.0006459031,Thunnus_orientalis_JN631238.1:0.0137376450)78.7/43:0.0012851403)83.6/67:0.0023912096,((Thunnus_orientalis_JN631183.1:0.0012515123,Thunnus_orientalis_JN631197.1:0.0011312114)96.5/100:0.0048812743,(Thunnus_orientalis_JN631184.1:0.0023858640,Thunnus_orientalis_JN631226.1:0.0023922760)0/84:0.0000020866)96.5/100:0.0061793296)84.3/57:0.0025376225,(((((Thunnus_orientalis_JN631173.1:0.0024433013,Thunnus_orientalis_JN631196.1:0.0024378649)76.2/100:0.0012488812,Thunnus_orientalis_JN631233.1:0.0012284724)99.1/100:0.0124646304,(Thunnus_orientalis_JN631192.1:0.0011552254,((Thunnus_orientalis_JN631205.1:0.0000010011,Thunnus_orientalis_JN631209.1:0.0000010011)91.1/100:0.0035823525,Thunnus_orientalis_JN631240.1:0.0037527444)87.2/100:0.0025119307)94.4/100:0.0073192203)64.5/70:0.0014106597,(Thunnus_orientalis_JN631186.1:0.0049839542,Thunnus_orientalis_JN631190.1:0.0062786599)83.7/92:0.0027127936)19.2/52:0.0011766033,((Thunnus_orientalis_JN631182.1:0.0024428711,Thunnus_orientalis_JN631200.1:0.0012206927)75.8/100:0.0015967015,(Thunnus_orientalis_JN631185.1:0.0057910696,Thunnus_orientalis_JN631199.1:0.0041306239)82.3/100:0.0023431761)95.6/100:0.0070695789)77.4/64:0.0015442642)71.6/57:0.0008658091,Thunnus_orientalis_JN631224.1:0.0100836359)77.9/94:0.0015148628,(((Thunnus_orientalis_JN631178.1:0.0011837709,(Thunnus_orientalis_JN631215.1:0.0011839315,Thunnus_orientalis_JN631232.1:0.0000010011)0/61:0.0000010011)0/88:0.0000029598,Thunnus_orientalis_JN631225.1:0.0023885318)92.2/99:0.0059844361,((Thunnus_orientalis_JN631211.1:0.0048838301,Thunnus_orientalis_JN631217.1:0.0024228639)86.6/100:0.0036973688,Thunnus_orientalis_JN631228.1:0.0036245693)53.6/93:0.0037365190)93/100:0.0061124971)85.4/98:0.0033291705,(((Thunnus_orientalis_JN631191.1:0.0000010011,Thunnus_orientalis_JN631218.1:0.0011790673)0/73:0.0000010011,Thunnus_orientalis_JN631246.1:0.0011872489)76.6/98:0.0018413146,(Thunnus_orientalis_JN631195.1:0.0023620280,Thunnus_orientalis_JN631216.1:0.0000027188)63.8/92:0.0030074194)79.8/91:0.0046357498)72.9/90:0.0020402352,Thunnus_orientalis_JN631180.1:0.0050518749)80.8/75:0.0023609982,(Thunnus_orientalis_JN631187.1:0.0000029870,Thunnus_orientalis_JN631188.1:0.0023595105)99.8/100:0.0110256389)0/54:0.0000024620,((((Thunnus_orientalis_JN631177.1:0.0023234244,Thunnus_orientalis_JN631194.1:0.0047403260)0/84:0.0000020102,Thunnus_orientalis_JN631245.1:0.0071652832)88.9/89:0.0035266727,(Thunnus_orientalis_JN631189.1:0.0072161068,Thunnus_orientalis_JN631237.1:0.0012027141)87.5/97:0.0023534649)0/80:0.0000024777,Thunnus_orientalis_JN631223.1:0.0072286177)85.2/64:0.0011931885)75.4/75:0.0012158961,Thunnus_orientalis_JN631234.1:0.0062636176)76.9/87:0.0011742603,((((Thunnus_orientalis_JN631201.1:0.0000026439,(Thunnus_orientalis_GU256524:0.0000010011,Thunnus_orientalis_KF906721:0.0141951316)100/100:0.0539610174)93.8/98:0.0063307834,Thunnus_orientalis_JN631207.1:0.0048008663)92.5/96:0.0050270506,(Thunnus_orientalis_JN631227.1:0.0023983396,Thunnus_orientalis_JN631230.1:0.0076716847)26.9/65:0.0024524934)0/63:0.0000028358,Thunnus_orientalis_NC_008455:0.0012007043)72.7/80:0.0011878952)0/75:0.0000026773,((Thunnus_orientalis_JN631198.1:0.0000010011,Thunnus_orientalis_JN631229.1:0.0000010011)87.5/100:0.0024885420,Thunnus_orientalis_JN631210.1:0.0050656476)83.7/66:0.0023850628)59.6/63:0.0011849166,Thunnus_orientalis_JN631248.1:0.0085667674)0/91:0.0000025285,((Thunnus_orientalis_JN631203.1:0.0000010011,Thunnus_orientalis_JN631204.1:0.0000010011)93.9/100:0.0037181153,Thunnus_orientalis_JN631231.1:0.0011409101)89.3/99:0.0024376482)75.5/95:0.0012033575,(Thunnus_orientalis_JN631214.1:0.0062410207,Thunnus_orientalis_JN631236.1:0.0023560709)76.5/98:0.0012205409)89.4/100:0.0036545329,Thunnus_orientalis_JN631213.1:0.0050590887)88.2/100:0.0037526006,Thunnus_orientalis_JN631175.1:0.0012049464)0/91:0.0000028390,Thunnus_orientalis_JN631176.1:0.0011924633);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -6900.242527
+Robinson-Foulds distance between ML tree and consensus tree: 18
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Thunnus_orientalis_JN631171.1
+|
+|                                                           +--Thunnus_orientalis_JN631172.1
+|                                                        +--| (51)
+|                                                        |  |     +--Thunnus_orientalis_JN631193.1
+|                                                        |  |  +--| (100)
+|                                                        |  |  |  +--Thunnus_orientalis_JN631206.1
+|                                                        |  +--| (58)
+|                                                        |     +--Thunnus_orientalis_JN631221.1
+|                                                     +--| (57)
+|                                                     |  |        +--Thunnus_orientalis_JN631181.1
+|                                                     |  |     +--| (83)
+|                                                     |  |     |  +--Thunnus_orientalis_JN631242.1
+|                                                     |  |  +--| (95)
+|                                                     |  |  |  +--Thunnus_orientalis_JN631250.1
+|                                                     |  +--| (80)
+|                                                     |     |     +--Thunnus_orientalis_JN631202.1
+|                                                     |     |  +--| (100)
+|                                                     |     |  |  +--Thunnus_orientalis_JN631222.1
+|                                                     |     +--| (82)
+|                                                     |        +--Thunnus_orientalis_JN631220.1
+|                                                  +--| (37)
+|                                                  |  |        +--Thunnus_orientalis_JN631174.1
+|                                                  |  |     +--| (75)
+|                                                  |  |     |  |                                           +--Thunnus_thynnus_MH626332.1
+|                                                  |  |     |  |                                        +--| (68)
+|                                                  |  |     |  |                                        |  |                                   +--Thunnus_thynnus_MH626333.1
+|                                                  |  |     |  |                                        |  |                                +--| (100)
+|                                                  |  |     |  |                                        |  |                                |  +--Thunnus_thynnus_MH626341.1
+|                                                  |  |     |  |                                        |  |                             +--| (16)
+|                                                  |  |     |  |                                        |  |                             |  |        +--Thunnus_thynnus_MH626337.1
+|                                                  |  |     |  |                                        |  |                             |  |     +--| (100)
+|                                                  |  |     |  |                                        |  |                             |  |     |  +--Thunnus_thynnus_MH626348.1
+|                                                  |  |     |  |                                        |  |                             |  |  +--| (67)
+|                                                  |  |     |  |                                        |  |                             |  |  |  +--Thunnus_thynnus_MH626350.1
+|                                                  |  |     |  |                                        |  |                             |  +--| (100)
+|                                                  |  |     |  |                                        |  |                             |     +--Thunnus_thynnus_MH626381.1
+|                                                  |  |     |  |                                        |  |                          +--| (5)
+|                                                  |  |     |  |                                        |  |                          |  |  +--Thunnus_thynnus_MH626366.1
+|                                                  |  |     |  |                                        |  |                          |  +--| (12)
+|                                                  |  |     |  |                                        |  |                          |     +--Thunnus_thynnus_MH626370.1
+|                                                  |  |     |  |                                        |  |                       +--| (18)
+|                                                  |  |     |  |                                        |  |                       |  |     +--Thunnus_thynnus_MH626347.1
+|                                                  |  |     |  |                                        |  |                       |  |  +--| (98)
+|                                                  |  |     |  |                                        |  |                       |  |  |  |  +--Thunnus_thynnus_AY302574
+|                                                  |  |     |  |                                        |  |                       |  |  |  +--| (99)
+|                                                  |  |     |  |                                        |  |                       |  |  |     +--Thunnus_thynnus_NC_004901
+|                                                  |  |     |  |                                        |  |                       |  +--| (100)
+|                                                  |  |     |  |                                        |  |                       |     |        +--Thunnus_thynnus_MH626364.1
+|                                                  |  |     |  |                                        |  |                       |     |     +--| (99)
+|                                                  |  |     |  |                                        |  |                       |     |     |  +--Thunnus_thynnus_MH626386.1
+|                                                  |  |     |  |                                        |  |                       |     |  +--| (55)
+|                                                  |  |     |  |                                        |  |                       |     |  |  |  +--Thunnus_thynnus_MH626382.1
+|                                                  |  |     |  |                                        |  |                       |     |  |  +--| (31)
+|                                                  |  |     |  |                                        |  |                       |     |  |     +--Thunnus_thynnus_MH626385.1
+|                                                  |  |     |  |                                        |  |                       |     +--| (34)
+|                                                  |  |     |  |                                        |  |                       |        +--Thunnus_thynnus_MH626383.1
+|                                                  |  |     |  |                                        |  |                    +--| (69)
+|                                                  |  |     |  |                                        |  |                    |  +--Thunnus_thynnus_MH626395.1
+|                                                  |  |     |  |                                        |  |                 +--| (13)
+|                                                  |  |     |  |                                        |  |                 |  +--Thunnus_thynnus_MH626372.1
+|                                                  |  |     |  |                                        |  |              +--| (73)
+|                                                  |  |     |  |                                        |  |              |  |                 +--Thunnus_thynnus_MH626334.1
+|                                                  |  |     |  |                                        |  |              |  |              +--| (66)
+|                                                  |  |     |  |                                        |  |              |  |              |  |     +--Thunnus_thynnus_MH626338.1
+|                                                  |  |     |  |                                        |  |              |  |              |  |  +--| (22)
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |                 +--Thunnus_thynnus_MH626345.1
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |              +--| (51)
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |              |  +--Thunnus_thynnus_MH626349.1
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |           +--| (69)
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |           |  +--Thunnus_thynnus_MH626357.1
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |        +--| (91)
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |        |  +--Thunnus_thynnus_MH626353.1
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |     +--| (100)
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |     |  +--Thunnus_thynnus_MH626346.1
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |  +--| (72)
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  |  |  +--Thunnus_thynnus_MH626355.1
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |  +--| (28)
+|                                                  |  |     |  |                                        |  |              |  |              |  |  |     +--Thunnus_thynnus_MH626361.1
+|                                                  |  |     |  |                                        |  |              |  |              |  +--| (70)
+|                                                  |  |     |  |                                        |  |              |  |              |     +--Thunnus_thynnus_MH626356.1
+|                                                  |  |     |  |                                        |  |              |  |           +--| (100)
+|                                                  |  |     |  |                                        |  |              |  |           |  +--Thunnus_thynnus_MH626354.1
+|                                                  |  |     |  |                                        |  |              |  |        +--| (32)
+|                                                  |  |     |  |                                        |  |              |  |        |  |     +--Thunnus_thynnus_MH626335.1
+|                                                  |  |     |  |                                        |  |              |  |        |  |  +--| (89)
+|                                                  |  |     |  |                                        |  |              |  |        |  |  |  +--Thunnus_thynnus_MH626340.1
+|                                                  |  |     |  |                                        |  |              |  |        |  +--| (63)
+|                                                  |  |     |  |                                        |  |              |  |        |     +--Thunnus_thynnus_MH626362.1
+|                                                  |  |     |  |                                        |  |              |  |     +--| (14)
+|                                                  |  |     |  |                                        |  |              |  |     |  +--Thunnus_thynnus_AB097669
+|                                                  |  |     |  |                                        |  |              |  |  +--| (10)
+|                                                  |  |     |  |                                        |  |              |  |  |  |           +--Thunnus_thynnus_MH626336.1
+|                                                  |  |     |  |                                        |  |              |  |  |  |        +--| (100)
+|                                                  |  |     |  |                                        |  |              |  |  |  |        |  |  +--Thunnus_thynnus_MH626343.1
+|                                                  |  |     |  |                                        |  |              |  |  |  |        |  +--| (61)
+|                                                  |  |     |  |                                        |  |              |  |  |  |        |     +--Thunnus_thynnus_MH626377.1
+|                                                  |  |     |  |                                        |  |              |  |  |  |     +--| (100)
+|                                                  |  |     |  |                                        |  |              |  |  |  |     |  +--Thunnus_thynnus_MH626365.1
+|                                                  |  |     |  |                                        |  |              |  |  |  |  +--| (99)
+|                                                  |  |     |  |                                        |  |              |  |  |  |  |  +--Thunnus_thynnus_MH626344.1
+|                                                  |  |     |  |                                        |  |              |  |  |  +--| (96)
+|                                                  |  |     |  |                                        |  |              |  |  |     +--Thunnus_thynnus_MH626374.1
+|                                                  |  |     |  |                                        |  |              |  +--| (9)
+|                                                  |  |     |  |                                        |  |              |     |              +--Thunnus_thynnus_MH626339.1
+|                                                  |  |     |  |                                        |  |              |     |           +--| (100)
+|                                                  |  |     |  |                                        |  |              |     |           |  |  +--Thunnus_thynnus_MH626388.1
+|                                                  |  |     |  |                                        |  |              |     |           |  +--| (63)
+|                                                  |  |     |  |                                        |  |              |     |           |     +--Thunnus_thynnus_MH626389.1
+|                                                  |  |     |  |                                        |  |              |     |        +--| (85)
+|                                                  |  |     |  |                                        |  |              |     |        |  +--Thunnus_thynnus_MH626387.1
+|                                                  |  |     |  |                                        |  |              |     |     +--| (99)
+|                                                  |  |     |  |                                        |  |              |     |     |  +--Thunnus_thynnus_MH626390.1
+|                                                  |  |     |  |                                        |  |              |     |  +--| (97)
+|                                                  |  |     |  |                                        |  |              |     |  |  +--Thunnus_thynnus_MH626359.1
+|                                                  |  |     |  |                                        |  |              |     +--| (81)
+|                                                  |  |     |  |                                        |  |              |        |     +--Thunnus_thynnus_MH626363.1
+|                                                  |  |     |  |                                        |  |              |        |  +--| (37)
+|                                                  |  |     |  |                                        |  |              |        |  |  |     +--Thunnus_thynnus_MH626368.1
+|                                                  |  |     |  |                                        |  |              |        |  |  |  +--| (65)
+|                                                  |  |     |  |                                        |  |              |        |  |  |  |  +--Thunnus_thynnus_MH626375.1
+|                                                  |  |     |  |                                        |  |              |        |  |  +--| (18)
+|                                                  |  |     |  |                                        |  |              |        |  |     |  +--Thunnus_thynnus_MH626392.1
+|                                                  |  |     |  |                                        |  |              |        |  |     +--| (50)
+|                                                  |  |     |  |                                        |  |              |        |  |        +--Thunnus_thynnus_MH626393.1
+|                                                  |  |     |  |                                        |  |              |        +--| (90)
+|                                                  |  |     |  |                                        |  |              |           +--Thunnus_thynnus_MH626391.1
+|                                                  |  |     |  |                                        |  |           +--| (38)
+|                                                  |  |     |  |                                        |  |           |  |     +--Thunnus_thynnus_MH626360.1
+|                                                  |  |     |  |                                        |  |           |  |  +--| (64)
+|                                                  |  |     |  |                                        |  |           |  |  |  +--Thunnus_thynnus_MH626394.1
+|                                                  |  |     |  |                                        |  |           |  +--| (58)
+|                                                  |  |     |  |                                        |  |           |     +--Thunnus_thynnus_JN086149
+|                                                  |  |     |  |                                        |  |        +--| (80)
+|                                                  |  |     |  |                                        |  |        |  +--Thunnus_thynnus_MH626358.1
+|                                                  |  |     |  |                                        |  |     +--| (43)
+|                                                  |  |     |  |                                        |  |     |  |  +--Thunnus_thynnus_MH626342.1
+|                                                  |  |     |  |                                        |  |     |  +--| (100)
+|                                                  |  |     |  |                                        |  |     |     |  +--Thunnus_thynnus_MH626373.1
+|                                                  |  |     |  |                                        |  |     |     +--| (100)
+|                                                  |  |     |  |                                        |  |     |        +--Thunnus_thynnus_MH626398.1
+|                                                  |  |     |  |                                        |  |  +--| (89)
+|                                                  |  |     |  |                                        |  |  |  |  +--Thunnus_thynnus_MH626352.1
+|                                                  |  |     |  |                                        |  |  |  +--| (100)
+|                                                  |  |     |  |                                        |  |  |     +--Thunnus_thynnus_MH626401.1
+|                                                  |  |     |  |                                        |  +--| (88)
+|                                                  |  |     |  |                                        |     |     +--Thunnus_thynnus_GU256522
+|                                                  |  |     |  |                                        |     |  +--| (64)
+|                                                  |  |     |  |                                        |     |  |  +--Thunnus_thynnus_NC_014052
+|                                                  |  |     |  |                                        |     +--| (100)
+|                                                  |  |     |  |                                        |        +---Thunnus_thynnus_KF906720
+|                                                  |  |     |  |                              +---------| (100)
+|                                                  |  |     |  |                              |         +--Thunnus_thynnus_MH626369.1
+|                                                  |  |     |  |      +-----------------------| (100)
+|                                                  |  |     |  |      |                       |                       +--Thunnus_maccoyii_GU256523
+|                                                  |  |     |  |      |                       |                    +--| (49)
+|                                                  |  |     |  |      |                       |                    |  +--Thunnus_maccoyii_KF925362
+|                                                  |  |     |  |      |                       |           +--------| (100)
+|                                                  |  |     |  |      |                       |           |        +--Thunnus_maccoyii_NC_014101
+|                                                  |  |     |  |      |                       |        +--| (96)
+|                                                  |  |     |  |      |                       |        |  +--Thunnus_maccoyii_JN086150
+|                                                  |  |     |  |      |                       |     +--| (95)
+|                                                  |  |     |  |      |                       |     |  |              +--Thunnus_obesus_GU256525
+|                                                  |  |     |  |      |                       |     |  |           +--| (100)
+|                                                  |  |     |  |      |                       |     |  |           |  |  +--Thunnus_obesus_KY400011
+|                                                  |  |     |  |      |                       |     |  |           |  +--| (51)
+|                                                  |  |     |  |      |                       |     |  |           |     +--Thunnus_obesus_NC_014059
+|                                                  |  |     |  |      |                       |     |  |        +--| (100)
+|                                                  |  |     |  |      |                       |     |  |        |  +--Thunnus_obesus_JN086152
+|                                                  |  |     |  |      |                       |     |  |     +--| (91)
+|                                                  |  |     |  |      |                       |     |  |     |  |     +--Thunnus_albacares_GU256528
+|                                                  |  |     |  |      |                       |     |  |     |  |  +--| (100)
+|                                                  |  |     |  |      |                       |     |  |     |  |  |  +--Thunnus_albacares_NC_014061
+|                                                  |  |     |  |      |                       |     |  |     |  +--| (100)
+|                                                  |  |     |  |      |                       |     |  |     |     +--Thunnus_albacares_JN086153
+|                                                  |  |     |  |      |                       |     |  |  +--| (72)
+|                                                  |  |     |  |      |                       |     |  |  |  +--Thunnus_albacares_KT724724
+|                                                  |  |     |  |      |                       |     |  +--| (90)
+|                                                  |  |     |  |      |                       |     |     |  +--Thunnus_albacares_KM588080
+|                                                  |  |     |  |      |                       |     |     +--| (99)
+|                                                  |  |     |  |      |                       |     |        +---Thunnus_albacares_KP259550
+|                                                  |  |     |  |      |                       +-----| (99)
+|                                                  |  |     |  |      |                             |             +--Thunnus_tonggol_HQ425780
+|                                                  |  |     |  |      |                             |          +--| (92)
+|                                                  |  |     |  |      |                             |          |  +--Thunnus_tonggol_NC_020673
+|                                                  |  |     |  |      |                             |       +--| (100)
+|                                                  |  |     |  |      |                             |       |  +--Thunnus_tonggol_JN086154
+|                                                  |  |     |  |      |                             |  +----| (100)
+|                                                  |  |     |  |      |                             |  |    |  +--Thunnus_tonggol_MW232430
+|                                                  |  |     |  |      |                             |  |    +--| (97)
+|                                                  |  |     |  |      |                             |  |       +--Thunnus_tonggol_MW232431
+|                                                  |  |     |  |      |                             +--| (100)
+|                                                  |  |     |  |      |                                |         +--Thunnus_atlanticus_KM405517
+|                                                  |  |     |  |      |                                |      +--| (100)
+|                                                  |  |     |  |      |                                |      |  +--Thunnus_atlanticus_NC_025519
+|                                                  |  |     |  |      |                                |   +--| (100)
+|                                                  |  |     |  |      |                                |   |  +--Thunnus_atlanticus_KU955343
+|                                                  |  |     |  |      |                                +---| (100)
+|                                                  |  |     |  |      |                                    +---Thunnus_atlanticus_KU955344
+|                                                  |  |     |  +------| (100)
+|                                                  |  |     |         |            +--Thunnus_alalunga_AB101291
+|                                                  |  |     |         |        +---| (100)
+|                                                  |  |     |         |        |   +--Thunnus_alalunga_NC_005317
+|                                                  |  |     |         |     +--| (89)
+|                                                  |  |     |         |     |  +--Thunnus_alalunga_JN086151
+|                                                  |  |     |         |  +--| (98)
+|                                                  |  |     |         |  |  +--------------Thunnus_alalunga_GU256526
+|                                                  |  |     |         +--| (99)
+|                                                  |  |     |            +--Thunnus_alalunga_KP259549
+|                                                  |  |  +--| (95)
+|                                                  |  |  |  |  +--Thunnus_orientalis_JN631212.1
+|                                                  |  |  |  +--| (100)
+|                                                  |  |  |     |  +--Thunnus_orientalis_JN631243.1
+|                                                  |  |  |     +--| (100)
+|                                                  |  |  |        +--Thunnus_orientalis_JN631244.1
+|                                                  |  +--| (44)
+|                                                  |     +--Thunnus_orientalis_JN631208.1
+|                                               +--| (67)
+|                                               |  |           +--Thunnus_orientalis_JN631179.1
+|                                               |  |        +--| (99)
+|                                               |  |        |  |     +--Thunnus_orientalis_JN631219.1
+|                                               |  |        |  |  +--| (100)
+|                                               |  |        |  |  |  |  +--Thunnus_orientalis_JN631247.1
+|                                               |  |        |  |  |  +--| (100)
+|                                               |  |        |  |  |     +--Thunnus_orientalis_JN631249.1
+|                                               |  |        |  +--| (100)
+|                                               |  |        |     +--Thunnus_orientalis_JN631235.1
+|                                               |  |     +--| (100)
+|                                               |  |     |  +--Thunnus_orientalis_JN631239.1
+|                                               |  |  +--| (57)
+|                                               |  |  |  +--Thunnus_orientalis_JN631241.1
+|                                               |  +--| (43)
+|                                               |     +--Thunnus_orientalis_JN631238.1
+|                                            +--| (57)
+|                                            |  |     +--Thunnus_orientalis_JN631183.1
+|                                            |  |  +--| (100)
+|                                            |  |  |  +--Thunnus_orientalis_JN631197.1
+|                                            |  +--| (100)
+|                                            |     |  +--Thunnus_orientalis_JN631184.1
+|                                            |     +--| (84)
+|                                            |        +--Thunnus_orientalis_JN631226.1
+|                                         +--| (57)
+|                                         |  |              +--Thunnus_orientalis_JN631173.1
+|                                         |  |           +--| (100)
+|                                         |  |           |  +--Thunnus_orientalis_JN631196.1
+|                                         |  |        +--| (100)
+|                                         |  |        |  +--Thunnus_orientalis_JN631233.1
+|                                         |  |     +--| (70)
+|                                         |  |     |  |  +--Thunnus_orientalis_JN631192.1
+|                                         |  |     |  +--| (100)
+|                                         |  |     |     |     +--Thunnus_orientalis_JN631205.1
+|                                         |  |     |     |  +--| (100)
+|                                         |  |     |     |  |  +--Thunnus_orientalis_JN631209.1
+|                                         |  |     |     +--| (100)
+|                                         |  |     |        +--Thunnus_orientalis_JN631240.1
+|                                         |  |  +--| (52)
+|                                         |  |  |  |  +--Thunnus_orientalis_JN631186.1
+|                                         |  |  |  +--| (92)
+|                                         |  |  |     +--Thunnus_orientalis_JN631190.1
+|                                         |  +--| (64)
+|                                         |     |     +--Thunnus_orientalis_JN631182.1
+|                                         |     |  +--| (100)
+|                                         |     |  |  +--Thunnus_orientalis_JN631200.1
+|                                         |     +--| (100)
+|                                         |        |  +--Thunnus_orientalis_JN631185.1
+|                                         |        +--| (100)
+|                                         |           +--Thunnus_orientalis_JN631199.1
+|                                      +--| (94)
+|                                      |  +--Thunnus_orientalis_JN631224.1
+|                                   +--| (98)
+|                                   |  |        +--Thunnus_orientalis_JN631178.1
+|                                   |  |     +--| (88)
+|                                   |  |     |  |  +--Thunnus_orientalis_JN631215.1
+|                                   |  |     |  +--| (61)
+|                                   |  |     |     +--Thunnus_orientalis_JN631232.1
+|                                   |  |  +--| (99)
+|                                   |  |  |  +--Thunnus_orientalis_JN631225.1
+|                                   |  +--| (100)
+|                                   |     |     +--Thunnus_orientalis_JN631211.1
+|                                   |     |  +--| (100)
+|                                   |     |  |  +--Thunnus_orientalis_JN631217.1
+|                                   |     +--| (93)
+|                                   |        +--Thunnus_orientalis_JN631228.1
+|                                +--| (90)
+|                                |  |        +--Thunnus_orientalis_JN631191.1
+|                                |  |     +--| (73)
+|                                |  |     |  +--Thunnus_orientalis_JN631218.1
+|                                |  |  +--| (98)
+|                                |  |  |  +--Thunnus_orientalis_JN631246.1
+|                                |  +--| (91)
+|                                |     |  +--Thunnus_orientalis_JN631195.1
+|                                |     +--| (92)
+|                                |        +--Thunnus_orientalis_JN631216.1
+|                             +--| (75)
+|                             |  +--Thunnus_orientalis_JN631180.1
+|                          +--| (54)
+|                          |  |  +--Thunnus_orientalis_JN631187.1
+|                          |  +--| (100)
+|                          |     +--Thunnus_orientalis_JN631188.1
+|                       +--| (75)
+|                       |  |           +--Thunnus_orientalis_JN631177.1
+|                       |  |        +--| (84)
+|                       |  |        |  +--Thunnus_orientalis_JN631194.1
+|                       |  |     +--| (89)
+|                       |  |     |  +--Thunnus_orientalis_JN631245.1
+|                       |  |  +--| (80)
+|                       |  |  |  |  +--Thunnus_orientalis_JN631189.1
+|                       |  |  |  +--| (97)
+|                       |  |  |     +--Thunnus_orientalis_JN631237.1
+|                       |  +--| (64)
+|                       |     +--Thunnus_orientalis_JN631223.1
+|                    +--| (87)
+|                    |  +--Thunnus_orientalis_JN631234.1
+|                 +--| (75)
+|                 |  |           +--Thunnus_orientalis_JN631201.1
+|                 |  |        +--| (98)
+|                 |  |        |  |             +--Thunnus_orientalis_GU256524
+|                 |  |        |  +-------------| (100)
+|                 |  |        |                +--Thunnus_orientalis_KF906721
+|                 |  |     +--| (96)
+|                 |  |     |  +--Thunnus_orientalis_JN631207.1
+|                 |  |  +--| (63)
+|                 |  |  |  |  +--Thunnus_orientalis_JN631227.1
+|                 |  |  |  +--| (65)
+|                 |  |  |     +--Thunnus_orientalis_JN631230.1
+|                 |  +--| (80)
+|                 |     +--Thunnus_orientalis_NC_008455
+|              +--| (63)
+|              |  |     +--Thunnus_orientalis_JN631198.1
+|              |  |  +--| (100)
+|              |  |  |  +--Thunnus_orientalis_JN631229.1
+|              |  +--| (66)
+|              |     +--Thunnus_orientalis_JN631210.1
+|           +--| (91)
+|           |  +--Thunnus_orientalis_JN631248.1
+|        +--| (95)
+|        |  |     +--Thunnus_orientalis_JN631203.1
+|        |  |  +--| (100)
+|        |  |  |  +--Thunnus_orientalis_JN631204.1
+|        |  +--| (99)
+|        |     +--Thunnus_orientalis_JN631231.1
+|     +--| (100)
+|     |  |  +--Thunnus_orientalis_JN631214.1
+|     |  +--| (98)
+|     |     +--Thunnus_orientalis_JN631236.1
+|  +--| (100)
+|  |  +--Thunnus_orientalis_JN631213.1
++--| (91)
+|  +--Thunnus_orientalis_JN631175.1
+|
++--Thunnus_orientalis_JN631176.1
+
+
+Consensus tree in newick format: 
+
+(Thunnus_orientalis_JN631171.1:0.0048753528,((((((((((((((((((((Thunnus_orientalis_JN631172.1:0.0097483051,((Thunnus_orientalis_JN631193.1:0.0010930740,Thunnus_orientalis_JN631206.1:0.0025594757)100:0.0069316845,Thunnus_orientalis_JN631221.1:0.0146356134)58:0.0017818548)51:0.0000020967,(((Thunnus_orientalis_JN631181.1:0.0000020967,Thunnus_orientalis_JN631242.1:0.0023650839)83:0.0000020967,Thunnus_orientalis_JN631250.1:0.0060259373)95:0.0011880420,((Thunnus_orientalis_JN631202.1:0.0023338559,Thunnus_orientalis_JN631222.1:0.0011968644)100:0.0052355416,Thunnus_orientalis_JN631220.1:0.0140774914)82:0.0008812498)80:0.0012012103)57:0.0023828463,(((Thunnus_orientalis_JN631174.1:0.0061092251,((((Thunnus_thynnus_MH626332.1:0.0000020967,((((((((((((Thunnus_thynnus_MH626333.1:0.0000020967,Thunnus_thynnus_MH626341.1:0.0024308015)100:0.0036611374,(((Thunnus_thynnus_MH626337.1:0.0000020967,Thunnus_thynnus_MH626348.1:0.0024339984)100:0.0012130158,Thunnus_thynnus_MH626350.1:0.0000020967)67:0.0000020967,Thunnus_thynnus_MH626381.1:0.0024416047)100:0.0036713771)16:0.0000020967,(Thunnus_thynnus_MH626366.1:0.0024298521,Thunnus_thynnus_MH626370.1:0.0024319863)12:0.0000020967)5:0.0000020967,((Thunnus_thynnus_MH626347.1:0.0011896789,(Thunnus_thynnus_AY302574:0.0000020967,Thunnus_thynnus_NC_004901:0.0000020967)99:0.0012033664)98:0.0024198155,(((Thunnus_thynnus_MH626364.1:0.0023972704,Thunnus_thynnus_MH626386.1:0.0012288452)99:0.0024028975,(Thunnus_thynnus_MH626382.1:0.0012006606,Thunnus_thynnus_MH626385.1:0.0000020967)31:0.0000020967)55:0.0012002993,Thunnus_thynnus_MH626383.1:0.0000020967)34:0.0000020967)100:0.0024240990)18:0.0000020967,Thunnus_thynnus_MH626395.1:0.0062009062)69:0.0012048755,Thunnus_thynnus_MH626372.1:0.0036429526)13:0.0000020967,((((((Thunnus_thynnus_MH626334.1:0.0000020967,((Thunnus_thynnus_MH626338.1:0.0011874535,((((((Thunnus_thynnus_MH626345.1:0.0011853830,Thunnus_thynnus_MH626349.1:0.0011860270)51:0.0000020967,Thunnus_thynnus_MH626357.1:0.0000020967)69:0.0000020967,Thunnus_thynnus_MH626353.1:0.0023920490)91:0.0011168809,Thunnus_thynnus_MH626346.1:0.0012739484)100:0.0062221763,Thunnus_thynnus_MH626355.1:0.0000020967)72:0.0011900712,Thunnus_thynnus_MH626361.1:0.0023933003)28:0.0000020967)22:0.0000020967,Thunnus_thynnus_MH626356.1:0.0011873952)70:0.0011928615)66:0.0011953751,Thunnus_thynnus_MH626354.1:0.0000020967)100:0.0073799428,((Thunnus_thynnus_MH626335.1:0.0024548676,Thunnus_thynnus_MH626340.1:0.0024268891)89:0.0012100749,Thunnus_thynnus_MH626362.1:0.0049659872)63:0.0011937930)32:0.0000020967,Thunnus_thynnus_AB097669:0.0073920252)14:0.0000020967,((((Thunnus_thynnus_MH626336.1:0.0000020967,(Thunnus_thynnus_MH626343.1:0.0012087877,Thunnus_thynnus_MH626377.1:0.0012129261)61:0.0000020967)100:0.0012120946,Thunnus_thynnus_MH626365.1:0.0000020967)100:0.0012086095,Thunnus_thynnus_MH626344.1:0.0000020967)99:0.0024335977,Thunnus_thynnus_MH626374.1:0.0049085408)96:0.0012096047)10:0.0000020967,(((((Thunnus_thynnus_MH626339.1:0.0011845186,(Thunnus_thynnus_MH626388.1:0.0000020967,Thunnus_thynnus_MH626389.1:0.0011853512)63:0.0000020967)100:0.0011911856,Thunnus_thynnus_MH626387.1:0.0012009896)85:0.0000020967,Thunnus_thynnus_MH626390.1:0.0048440402)99:0.0024682436,Thunnus_thynnus_MH626359.1:0.0113766336)97:0.0024009846,((Thunnus_thynnus_MH626363.1:0.0000020967,((Thunnus_thynnus_MH626368.1:0.0024163396,Thunnus_thynnus_MH626375.1:0.0000020967)65:0.0012019783,(Thunnus_thynnus_MH626392.1:0.0000020967,Thunnus_thynnus_MH626393.1:0.0024100375)50:0.0012044256)18:0.0000020967)37:0.0000020967,Thunnus_thynnus_MH626391.1:0.0087831817)90:0.0012127889)81:0.0012225917)9:0.0000020967)73:0.0012019200,((Thunnus_thynnus_MH626360.1:0.0037241361,Thunnus_thynnus_MH626394.1:0.0061235221)64:0.0012261446,Thunnus_thynnus_JN086149:0.0024241934)58:0.0000020967)38:0.0000020967,Thunnus_thynnus_MH626358.1:0.0024082242)80:0.0011893311,(Thunnus_thynnus_MH626342.1:0.0000020967,(Thunnus_thynnus_MH626373.1:0.0035859294,Thunnus_thynnus_MH626398.1:0.0011922014)100:0.0012235241)100:0.0073557911)43:0.0000020967,(Thunnus_thynnus_MH626352.1:0.0011942887,Thunnus_thynnus_MH626401.1:0.0000020967)100:0.0061035245)89:0.0048575574,((Thunnus_thynnus_GU256522:0.0000020967,Thunnus_thynnus_NC_014052:0.0000020967)64:0.0000020967,Thunnus_thynnus_KF906720:0.0170253911)100:0.0077819365)88:0.0024576350)68:0.0000020967,Thunnus_thynnus_MH626369.1:0.0011939127)100:0.0409014908,(((((Thunnus_maccoyii_GU256523:0.0000020967,Thunnus_maccoyii_KF925362:0.0044034976)49:0.0000024863,Thunnus_maccoyii_NC_014101:0.0000020967)100:0.0360827037,Thunnus_maccoyii_JN086150:0.0000020967)96:0.0035299079,(((((Thunnus_obesus_GU256525:0.0000020967,(Thunnus_obesus_KY400011:0.0000021025,Thunnus_obesus_NC_014059:0.0000020967)51:0.0000021025)100:0.0072783063,Thunnus_obesus_JN086152:0.0036988041)100:0.0121758668,((Thunnus_albacares_GU256528:0.0000020967,Thunnus_albacares_NC_014061:0.0000020967)100:0.0097671730,Thunnus_albacares_JN086153:0.0018559498)100:0.0022732827)91:0.0033969626,Thunnus_albacares_KT724724:0.0095258663)72:0.0060006010,(Thunnus_albacares_KM588080:0.0020405550,Thunnus_albacares_KP259550:0.0155749986)99:0.0091619202)90:0.0013876044)95:0.0044687727,((((Thunnus_tonggol_HQ425780:0.0000020967,Thunnus_tonggol_NC_020673:0.0000020967)92:0.0000021003,Thunnus_tonggol_JN086154:0.0000020967)100:0.0148382634,(Thunnus_tonggol_MW232430:0.0034363734,Thunnus_tonggol_MW232431:0.0117101570)97:0.0020804405)100:0.0203409358,(((Thunnus_atlanticus_KM405517:0.0000020967,Thunnus_atlanticus_NC_025519:0.0000020967)100:0.0037367633,Thunnus_atlanticus_KU955343:0.0050502909)100:0.0048793287,Thunnus_atlanticus_KU955344:0.0188295739)100:0.0176823580)100:0.0083605738)99:0.0256633728)100:0.0959763329,((((Thunnus_alalunga_AB101291:0.0000020967,Thunnus_alalunga_NC_005317:0.0000020967)100:0.0187949589,Thunnus_alalunga_JN086151:0.0104082488)89:0.0100970708,Thunnus_alalunga_GU256526:0.0581795207)98:0.0043469249,Thunnus_alalunga_KP259549:0.0121948929)99:0.0123624542)100:0.0286917832)75:0.0000020989,(Thunnus_orientalis_JN631212.1:0.0011925128,(Thunnus_orientalis_JN631243.1:0.0011796673,Thunnus_orientalis_JN631244.1:0.0011980152)100:0.0011656099)100:0.0049927771)95:0.0042303572,Thunnus_orientalis_JN631208.1:0.0107488321)44:0.0006293433)37:0.0000020967,((((Thunnus_orientalis_JN631179.1:0.0093823148,((Thunnus_orientalis_JN631219.1:0.0028692790,(Thunnus_orientalis_JN631247.1:0.0011863544,Thunnus_orientalis_JN631249.1:0.0000020967)100:0.0031177843)100:0.0011529116,Thunnus_orientalis_JN631235.1:0.0056901322)100:0.0050739711)99:0.0023646574,Thunnus_orientalis_JN631239.1:0.0054472298)100:0.0038619081,Thunnus_orientalis_JN631241.1:0.0090396996)57:0.0006443634,Thunnus_orientalis_JN631238.1:0.0137314210)43:0.0012855208)67:0.0023887805,((Thunnus_orientalis_JN631183.1:0.0012511122,Thunnus_orientalis_JN631197.1:0.0011311261)100:0.0048794747,(Thunnus_orientalis_JN631184.1:0.0023840618,Thunnus_orientalis_JN631226.1:0.0023904877)84:0.0000020967)100:0.0061770484)57:0.0025366728,(((((Thunnus_orientalis_JN631173.1:0.0024412463,Thunnus_orientalis_JN631196.1:0.0024358540)100:0.0012481332,Thunnus_orientalis_JN631233.1:0.0012277310)100:0.0124576589,(Thunnus_orientalis_JN631192.1:0.0011542775,((Thunnus_orientalis_JN631205.1:0.0000020967,Thunnus_orientalis_JN631209.1:0.0000020967)100:0.0035811016,Thunnus_orientalis_JN631240.1:0.0037512300)100:0.0025100030)100:0.0073148244)70:0.0014123236,(Thunnus_orientalis_JN631186.1:0.0049822948,Thunnus_orientalis_JN631190.1:0.0062758899)92:0.0027107760)52:0.0011752772,((Thunnus_orientalis_JN631182.1:0.0024408908,Thunnus_orientalis_JN631200.1:0.0012208724)100:0.0015953697,(Thunnus_orientalis_JN631185.1:0.0057885857,Thunnus_orientalis_JN631199.1:0.0041286985)100:0.0023418000)100:0.0070668432)64:0.0015434299)57:0.0008666971,Thunnus_orientalis_JN631224.1:0.0100782734)94:0.0015129360,(((Thunnus_orientalis_JN631178.1:0.0011833068,(Thunnus_orientalis_JN631215.1:0.0011834653,Thunnus_orientalis_JN631232.1:0.0000020967)61:0.0000020967)88:0.0000020967,Thunnus_orientalis_JN631225.1:0.0023866289)99:0.0059829779,((Thunnus_orientalis_JN631211.1:0.0048822403,Thunnus_orientalis_JN631217.1:0.0024210144)100:0.0036957222,Thunnus_orientalis_JN631228.1:0.0036240324)93:0.0037337909)100:0.0061100093)98:0.0033270251,(((Thunnus_orientalis_JN631191.1:0.0000020967,Thunnus_orientalis_JN631218.1:0.0011784846)73:0.0000020967,Thunnus_orientalis_JN631246.1:0.0011866665)98:0.0018400287,(Thunnus_orientalis_JN631195.1:0.0023601932,Thunnus_orientalis_JN631216.1:0.0000025102)92:0.0030067635)91:0.0046328485)90:0.0020404930,Thunnus_orientalis_JN631180.1:0.0050486831)75:0.0023591383,(Thunnus_orientalis_JN631187.1:0.0000020967,Thunnus_orientalis_JN631188.1:0.0023574753)100:0.0110209515)54:0.0000020989,((((Thunnus_orientalis_JN631177.1:0.0023214058,Thunnus_orientalis_JN631194.1:0.0047384066)84:0.0000020967,Thunnus_orientalis_JN631245.1:0.0071621421)89:0.0035253790,(Thunnus_orientalis_JN631189.1:0.0072129161,Thunnus_orientalis_JN631237.1:0.0012016634)97:0.0023513611)80:0.0000026511,Thunnus_orientalis_JN631223.1:0.0072251083)64:0.0011921051)75:0.0012141904,Thunnus_orientalis_JN631234.1:0.0062611063)87:0.0011742166,((((Thunnus_orientalis_JN631201.1:0.0000020989,(Thunnus_orientalis_GU256524:0.0000020967,Thunnus_orientalis_KF906721:0.0141892429)100:0.0539398011)98:0.0063281966,Thunnus_orientalis_JN631207.1:0.0047997083)96:0.0050242421,(Thunnus_orientalis_JN631227.1:0.0023976728,Thunnus_orientalis_JN631230.1:0.0076679540)65:0.0024502764)63:0.0000026511,Thunnus_orientalis_NC_008455:0.0011997361)80:0.0011869271)75:0.0000020967,((Thunnus_orientalis_JN631198.1:0.0000020967,Thunnus_orientalis_JN631229.1:0.0000020967)100:0.0024873712,Thunnus_orientalis_JN631210.1:0.0050630407)66:0.0023839078)63:0.0011840643,Thunnus_orientalis_JN631248.1:0.0085635286)91:0.0000020967,((Thunnus_orientalis_JN631203.1:0.0000020967,Thunnus_orientalis_JN631204.1:0.0000020967)100:0.0037159633,Thunnus_orientalis_JN631231.1:0.0011398653)99:0.0024362722)95:0.0012024742,(Thunnus_orientalis_JN631214.1:0.0062379338,Thunnus_orientalis_JN631236.1:0.0023554140)98:0.0012200168)100:0.0036517216,Thunnus_orientalis_JN631213.1:0.0050565104)100:0.0037510770,Thunnus_orientalis_JN631175.1:0.0012039927)91:0.0000020967,Thunnus_orientalis_JN631176.1:0.0011913957);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t D-loop.treefile -m "HKY{11.029}+F{0.313445,0.225848,0.154503,0.306204}+I{0.35485}+R3{0.518194,0.52122,0.103406,4.13638,0.0235494,12.8317}" --length 891
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/jc944626/CowmanLab/bioinfomaniacs/Tuna/Aligns/D-loop/Concatenated_Alignment_Cleaned.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/jc944626/CowmanLab/bioinfomaniacs/Tuna/Aligns/D-loop/Concatenated_Alignment_Cleaned.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Sep 29 16:09:37 2025
+Total CPU time used: 130.828775 seconds (0h:2m:10s)
+Total wall-clock time used: 179.245405 seconds (0h:2m:59s)
+

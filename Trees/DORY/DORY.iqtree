@@ -1,0 +1,380 @@
+IQ-TREE 2.2.2.2 COVID-edition built Nov 16 2022
+
+Input file name: /home/jc944626/CowmanLab/bioinfomaniacs/Tuna/Aligns/DORY/Concatenated_Alignment_Cleaned_Per_Taxon.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 608523
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 40 sequences with 2640 nucleotide sites
+Number of constant sites: 2598 (= 98.4091% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 2598 (= 98.4091% of all sites)
+Number of parsimony informative sites: 33
+Number of distinct site patterns: 46
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: HKY+F+I
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+HKY+F+I           -4113.528    8383.057 +    0.111    8387.869 +    0.123    8841.583 +    0.827
+K3Pu+F+I          -4112.127    8382.254 +    0.166    8387.191 +    0.172    8846.658 +   0.0654
+TPM3u+F+I         -4112.574    8383.148 +    0.106    8388.085 +     0.11    8847.552 -   0.0418
+TN+F+I            -4113.268    8384.536 +   0.0531    8389.474 +   0.0549    8848.940 -   0.0209
+TPM2u+F+I         -4113.481    8384.963 -   0.0429    8389.900 -   0.0444    8849.367 -   0.0169
+HKY+F+I+G4        -4113.895    8385.790 -   0.0284    8390.728 -   0.0293    8850.195 -   0.0112
+HKY+F+R2          -4114.032    8386.064 -   0.0247    8391.002 -   0.0256    8850.469 -  0.00973
+TIM+F+I           -4111.833    8383.667 +    0.082    8388.731 +   0.0796    8853.949 -  0.00171
+TIM3+F+I          -4112.307    8384.615 +    0.051    8389.679 -   0.0496    8854.897 -  0.00106
+K3Pu+F+I+G4       -4112.479    8384.959 -    0.043    8390.023 -   0.0417    8855.241 - 0.000895
+K3Pu+F+R2         -4112.697    8385.394 -   0.0346    8390.459 -   0.0336    8855.677 -  0.00072
+TPM3u+F+I+G4      -4112.944    8385.887 -    0.027    8390.952 -   0.0262    8856.170 - 0.000562
+TIM2+F+I          -4113.241    8386.481 -   0.0201    8391.546 -   0.0195    8856.764 - 0.000418
+TPM3u+F+R2        -4113.257    8386.514 -   0.0197    8391.579 -   0.0192    8856.797 - 0.000411
+TN+F+I+G4         -4113.662    8387.324 -   0.0132    8392.389 -   0.0128    8857.607 - 0.000274
+TPM2u+F+I+G4      -4113.840    8387.681 -    0.011    8392.745 -   0.0107    8857.964 - 0.000229
+TPM2u+F+R2        -4113.936    8387.871 -     0.01    8392.936 -  0.00973    8858.154 - 0.000209
+TN+F+R2           -4114.034    8388.068 -  0.00908    8393.133 -  0.00881    8858.351 - 0.000189
+TVM+F+I           -4111.586    8385.172 -   0.0386    8390.365 -   0.0352    8861.333 - 4.25e-05
+TIM+F+I+G4        -4112.230    8386.461 -   0.0203    8391.654 -   0.0185    8862.622 - 2.23e-05
+TIM+F+R2          -4112.671    8387.343 -    0.013    8392.536 -   0.0119    8863.504 - 1.44e-05
+TIM3+F+I+G4       -4112.715    8387.429 -   0.0125    8392.622 -   0.0114    8863.590 - 1.38e-05
+TIM3+F+R2         -4113.260    8388.519 -  0.00725    8393.713 -   0.0066    8864.681 - 7.98e-06
+TIM2+F+I+G4       -4113.614    8389.229 -  0.00508    8394.422 -  0.00463    8865.390 -  5.6e-06
+TIM2+F+R2         -4113.946    8389.891 -  0.00365    8395.085 -  0.00332    8866.053 - 4.02e-06
+GTR+F+I           -4111.319    8386.638 -   0.0186    8391.961 -   0.0158    8868.678 - 1.08e-06
+TVM+F+I+G4        -4111.964    8387.927 -  0.00974    8393.251 -  0.00831    8869.967 - 5.68e-07
+TVM+F+R2          -4112.278    8388.556 -  0.00711    8393.880 -  0.00607    8870.596 - 4.14e-07
+GTR+F+I+G4        -4111.733    8389.466 -  0.00451    8394.922 -   0.0036    8877.385 - 1.39e-08
+GTR+F+R2          -4112.264    8390.528 -  0.00265    8395.983 -  0.00212    8878.446 - 8.18e-09
+GTR+F+I+R2        -4111.332    8390.665 -  0.00248    8396.254 -  0.00185    8884.461 - 4.04e-10
+GTR+F+R3          -4111.604    8393.208 - 0.000695    8398.932 - 0.000485    8892.883 -    6e-12
+F81+F+I           -4144.697    8443.395 - 8.79e-15    8448.083 - 1.03e-14    8896.042 - 1.24e-12
+GTR+F+I+R3        -4111.318    8394.635 -  0.00034    8400.497 - 0.000222    8900.189 - 1.55e-13
+F81+F+R2          -4144.926    8445.852 - 2.57e-15    8450.665 - 2.83e-15    8904.378 - 1.91e-14
+F81+F+I+G4        -4145.089    8446.179 - 2.19e-15    8450.991 - 2.41e-15    8904.704 - 1.63e-14
+K2P+I             -4159.339    8468.678 - 2.84e-20    8473.125 - 3.76e-20    8909.568 - 1.43e-15
+K3P+I             -4158.062    8468.123 - 3.75e-20    8472.690 - 4.67e-20    8914.892 - 9.97e-17
+TPM3+I            -4158.690    8469.379 -    2e-20    8473.946 - 2.49e-20    8916.148 - 5.32e-17
+TNe+I             -4158.745    8469.491 - 1.89e-20    8474.057 - 2.36e-20    8916.260 - 5.03e-17
+TPM2+I            -4158.948    8469.896 - 1.55e-20    8474.463 - 1.93e-20    8916.665 - 4.11e-17
+K2P+R2            -4159.232    8470.463 - 1.16e-20    8475.030 - 1.45e-20    8917.232 -  3.1e-17
+K2P+I+G4          -4159.721    8471.441 - 7.14e-21    8476.008 -  8.9e-21    8918.210 -  1.9e-17
+TIMe+I            -4157.454    8468.908 - 2.53e-20    8473.597 - 2.97e-20    8921.555 - 3.56e-18
+K3P+R2            -4158.005    8470.010 - 1.46e-20    8474.699 - 1.71e-20    8922.657 - 2.05e-18
+TIM3e+I           -4158.074    8470.149 - 1.36e-20    8474.837 -  1.6e-20    8922.796 - 1.92e-18
+TIM2e+I           -4158.302    8470.603 - 1.09e-20    8475.292 - 1.27e-20    8923.250 - 1.53e-18
+K3P+I+G4          -4158.443    8470.886 - 9.43e-21    8475.575 -  1.1e-20    8923.534 - 1.33e-18
+TPM2+R2           -4158.749    8471.499 - 6.94e-21    8476.187 - 8.13e-21    8924.146 - 9.76e-19
+TPM3+R2           -4158.757    8471.515 - 6.88e-21    8476.203 - 8.07e-21    8924.162 - 9.68e-19
+TPM3+I+G4         -4159.084    8472.169 - 4.96e-21    8476.857 - 5.82e-21    8924.816 - 6.98e-19
+TNe+I+G4          -4159.114    8472.228 - 4.82e-21    8476.916 - 5.65e-21    8924.875 - 6.78e-19
+TNe+R2            -4159.139    8472.279 -  4.7e-21    8476.967 - 5.51e-21    8924.926 - 6.61e-19
+TPM2+I+G4         -4159.306    8472.613 - 3.98e-21    8477.301 - 4.66e-21    8925.260 - 5.59e-19
+TVMe+I            -4157.359    8470.719 - 1.02e-20    8475.531 - 1.13e-20    8929.245 - 7.62e-20
+TIMe+I+G4         -4157.821    8471.642 - 6.46e-21    8476.454 - 7.12e-21    8930.167 - 4.81e-20
+TIMe+R2           -4157.885    8471.770 - 6.06e-21    8476.582 - 6.67e-21    8930.296 - 4.51e-20
+TIM3e+I+G4        -4158.459    8472.918 - 3.41e-21    8477.730 - 3.76e-21    8931.444 - 2.54e-20
+TIM3e+R2          -4158.653    8473.307 - 2.81e-21    8478.119 -  3.1e-21    8931.832 - 2.09e-20
+TIM2e+R2          -4158.655    8473.309 - 2.81e-21    8478.121 - 3.09e-21    8931.835 - 2.09e-20
+TIM2e+I+G4        -4158.682    8473.365 - 2.73e-21    8478.177 - 3.01e-21    8931.891 - 2.03e-20
+SYM+I             -4156.810    8471.620 - 6.53e-21    8476.558 - 6.76e-21    8936.025 - 2.57e-21
+TVMe+R2           -4157.392    8472.783 - 3.65e-21    8477.721 - 3.78e-21    8937.187 - 1.44e-21
+TVMe+I+G4         -4157.778    8473.556 - 2.48e-21    8478.494 - 2.57e-21    8937.961 - 9.76e-22
+SYM+I+G4          -4157.121    8474.242 - 1.76e-21    8479.307 - 1.71e-21    8944.525 - 3.66e-23
+SYM+R2            -4157.329    8474.658 - 1.43e-21    8479.722 - 1.39e-21    8944.940 - 2.98e-23
+GTR+F+G4          -4154.787    8473.574 - 2.46e-21    8478.897 -  2.1e-21    8955.613 - 1.43e-25
+JC+I              -4189.611    8527.223 - 5.51e-33    8531.550 - 7.73e-33    8962.234 - 5.23e-27
+JC+R2             -4189.761    8529.521 - 1.75e-33    8533.967 - 2.31e-33    8970.411 - 8.77e-29
+JC+I+G4           -4190.052    8530.104 -  1.3e-33    8534.550 - 1.73e-33    8970.994 - 6.55e-29
+GTR+F             -4188.935    8539.871 - 9.87e-36    8545.064 - 8.99e-36    9016.032 - 1.09e-38
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: HKY+F+I
+
+Rate parameter R:
+
+  A-C: 1.0000
+  A-G: 9.0626
+  A-T: 1.0000
+  C-G: 1.0000
+  C-T: 9.0626
+  G-T: 1.0000
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.3219
+  pi(C) = 0.2587
+  pi(G) = 0.2107
+  pi(T) = 0.2087
+
+Rate matrix Q:
+
+  A   -0.8784   0.09559    0.7057   0.07714
+  C     0.119   -0.8959   0.07787    0.6991
+  G     1.078   0.09559    -1.251   0.07714
+  T     0.119    0.8663   0.07787    -1.063
+
+Model of rate heterogeneity: Invar
+Proportion of invariable sites: 0.9763
+
+ Category  Relative_rate  Proportion
+  0         0              0.9763
+  1         42.16          0.02372
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -4108.7284 (s.e. 72.4641)
+Unconstrained log-likelihood (without tree): -3954.3248
+Number of free parameters (#branches + #model parameters): 78
+Akaike information criterion (AIC) score: 8373.4568
+Corrected Akaike information criterion (AICc) score: 8378.2690
+Bayesian information criterion (BIC) score: 8831.9825
+
+Total tree length (sum of branch lengths): 0.0274
+Sum of internal branch lengths: 0.0107 (39.1686% of tree length)
+
+WARNING: 14 near-zero internal branches (<0.0004) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AB097669_Thunnus_thynnus' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++**AB097669_Thunnus_thynnus
+|
+|                                                              +**AB101291_Thunnus_alalunga
+|                                                         +----| (90.3/94)
+|                                                         |    +**NC_005317_Thunnus_alalunga
+|                                                      +--| (39.4/66)
+|                                                      |  |  +----GU256526_Thunnus_alalunga
+|                                                      |  +**| (0/66)
+|                                                      |     +--KP259549_Thunnus_alalunga
+|                                                   +**| (0/67)
+|                                                   |  +----------JN086151_Thunnus_alalunga
+|                                       +-----------| (87.3/76)
+|                                       |           |       +----GU256524_Thunnus_orientalis
+|                                       |           +-------| (86.7/76)
+|                                       |                   +----NC_008455_Thunnus_orientalis
+|                 +---------------------| (97.7/99)
+|                 |                     +-----------KF906721_Thunnus_orientalis
+|              +--| (86.4/93)
+|              |  +**MW232431_Thunnus_tonggol
+|           +**| (0/30)
+|           |  |        +**KM405517_Thunnus_atlanticus
+|           |  |     +--| (85.2/98)
+|           |  |     |  +**NC_025519_Thunnus_atlanticus
+|           |  |  +**| (0/64)
+|           |  |  |  +----KU955344_Thunnus_atlanticus
+|           |  +--| (86.4/97)
+|           |     +**KU955343_Thunnus_atlanticus
+|        +--| (77.5/46)
+|        |  |             +**HQ425780_Thunnus_tonggol
+|        |  |        +----| (87.2/100)
+|        |  |        |    +**JN086154_Thunnus_tonggol
+|        |  |     +**| (0/19)
+|        |  |     |  |     +----JN086150_Thunnus_maccoyii
+|        |  |     |  |  +**| (0/60)
+|        |  |     |  |  |  +**KT724724_Thunnus_albacares
+|        |  |     |  +--| (0/61)
+|        |  |     |     +**NC_014101_Thunnus_maccoyii
+|        |  |  +**| (0/15)
+|        |  |  |  +**MW232430_Thunnus_tonggol
+|        |  +**| (0/19)
+|        |     |  +**KM588080_Thunnus_albacares
+|        |     +**| (0/72)
+|        |        +**KP259550_Thunnus_albacares
+|     +--| (77.3/37)
+|     |  |       +**GU256528_Thunnus_albacares
+|     |  |  +----| (89.9/96)
+|     |  |  |    +**JN086153_Thunnus_albacares
+|     |  +--| (78.8/76)
+|     |     |  +**JN086152_Thunnus_obesus
+|     |     +--| (77.3/93)
+|     |        |     +**KY400011_Thunnus_obesus
+|     |        |  +**| (0/48)
+|     |        |  |  +**NC_014059_Thunnus_obesus
+|     |        +--| (0/88)
+|     |           +**GU256525_Thunnus_obesus
+|  +--| (79.8/63)
+|  |  |  +**GU256523_Thunnus_maccoyii
+|  |  +--| (0/44)
+|  |     |  +--------------------KF925362_Thunnus_maccoyii
+|  |     +**| (0/43)
+|  |        +**PV069719_Thunnus_maccoyii
++**| (0/56)
+|  |        +**GU256522_Thunnus_thynnus
+|  |     +**| (0/91)
+|  |     |  +**NC_014052_Thunnus_thynnus
+|  |  +--| (79.6/69)
+|  |  |  +----------KF906720_Thunnus_thynnus
+|  +--| (79.5/67)
+|     +----JN086149_Thunnus_thynnus
+|
+|     +**AY302574_Thunnus_thynnus
+|  +--| (73.5/97)
+|  |  +**NC_004901_Thunnus_thynnus
++**| (0/33)
+   +**MT410869_Thunnus_thynnus
+
+Tree in newick format:
+
+(AB097669_Thunnus_thynnus:0.0000010000,(((((((((((AB101291_Thunnus_alalunga:0.0000010000,NC_005317_Thunnus_alalunga:0.0000010000)90.3/94:0.0007673512,(GU256526_Thunnus_alalunga:0.0007741031,KP259549_Thunnus_alalunga:0.0003801343)0/66:0.0000025061)39.4/66:0.0003874373,JN086151_Thunnus_alalunga:0.0016091458)0/67:0.0000021305,(GU256524_Thunnus_orientalis:0.0008167086,NC_008455_Thunnus_orientalis:0.0007639424)86.7/76:0.0011942999)87.3/76:0.0016832372,KF906721_Thunnus_orientalis:0.0017172131)97.7/99:0.0031373100,MW232431_Thunnus_tonggol:0.0000010000)86.4/93:0.0003830801,(((KM405517_Thunnus_atlanticus:0.0000010000,NC_025519_Thunnus_atlanticus:0.0000010000)85.2/98:0.0003808963,KU955344_Thunnus_atlanticus:0.0007743066)0/64:0.0000010000,KU955343_Thunnus_atlanticus:0.0000010000)86.4/97:0.0003824712)0/30:0.0000022457,((((HQ425780_Thunnus_tonggol:0.0000010000,JN086154_Thunnus_tonggol:0.0000010000)87.2/100:0.0007770350,((JN086150_Thunnus_maccoyii:0.0007828167,KT724724_Thunnus_albacares:0.0000010000)0/60:0.0000025097,NC_014101_Thunnus_maccoyii:0.0000010000)0/61:0.0003817126)0/19:0.0000010000,MW232430_Thunnus_tonggol:0.0000010000)0/15:0.0000010000,(KM588080_Thunnus_albacares:0.0000010000,KP259550_Thunnus_albacares:0.0000010000)0/72:0.0000010000)0/19:0.0000010000)77.5/46:0.0003867262,((GU256528_Thunnus_albacares:0.0000010000,JN086153_Thunnus_albacares:0.0000010000)89.9/96:0.0007958397,(JN086152_Thunnus_obesus:0.0000010000,((KY400011_Thunnus_obesus:0.0000010000,NC_014059_Thunnus_obesus:0.0000010000)0/48:0.0000025502,GU256525_Thunnus_obesus:0.0000010000)0/88:0.0003894175)77.3/93:0.0004125262)78.8/76:0.0003874379)77.3/37:0.0003985166,(GU256523_Thunnus_maccoyii:0.0000010000,(KF925362_Thunnus_maccoyii:0.0030786033,PV069719_Thunnus_maccoyii:0.0000020828)0/43:0.0000025482)0/44:0.0003923713)79.8/63:0.0003938504,(((GU256522_Thunnus_thynnus:0.0000010000,NC_014052_Thunnus_thynnus:0.0000010000)0/91:0.0000010000,KF906720_Thunnus_thynnus:0.0016475218)79.6/69:0.0003880357,JN086149_Thunnus_thynnus:0.0007913859)79.5/67:0.0004074720)0/56:0.0000010000,((AY302574_Thunnus_thynnus:0.0000010000,NC_004901_Thunnus_thynnus:0.0000010000)73.5/97:0.0003921763,MT410869_Thunnus_thynnus:0.0000010000)0/33:0.0000010000);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -4108.880494
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--AB097669_Thunnus_thynnus
+|
+|                                                              +--AB101291_Thunnus_alalunga
+|                                                         +----| (94)
+|                                                         |    +--NC_005317_Thunnus_alalunga
+|                                                      +--| (66)
+|                                                      |  |  +----GU256526_Thunnus_alalunga
+|                                                      |  +--| (66)
+|                                                      |     +--KP259549_Thunnus_alalunga
+|                                                   +--| (67)
+|                                                   |  +----------JN086151_Thunnus_alalunga
+|                                       +-----------| (76)
+|                                       |           |       +----GU256524_Thunnus_orientalis
+|                                       |           +-------| (76)
+|                                       |                   +----NC_008455_Thunnus_orientalis
+|                 +---------------------| (99)
+|                 |                     +-----------KF906721_Thunnus_orientalis
+|              +--| (93)
+|              |  +--MW232431_Thunnus_tonggol
+|           +--| (30)
+|           |  |        +--KM405517_Thunnus_atlanticus
+|           |  |     +--| (98)
+|           |  |     |  +--NC_025519_Thunnus_atlanticus
+|           |  |  +--| (64)
+|           |  |  |  +----KU955344_Thunnus_atlanticus
+|           |  +--| (97)
+|           |     +--KU955343_Thunnus_atlanticus
+|        +--| (46)
+|        |  |                +**HQ425780_Thunnus_tonggol
+|        |  |             +--|
+|        |  |             |  +**NC_020673_Thunnus_tonggol
+|        |  |        +----| (100)
+|        |  |        |    +--JN086154_Thunnus_tonggol
+|        |  |     +--| (19)
+|        |  |     |  |     +----JN086150_Thunnus_maccoyii
+|        |  |     |  |  +--| (60)
+|        |  |     |  |  |  +--KT724724_Thunnus_albacares
+|        |  |     |  +--| (61)
+|        |  |     |     +--NC_014101_Thunnus_maccoyii
+|        |  |  +--| (15)
+|        |  |  |  +--MW232430_Thunnus_tonggol
+|        |  +--| (19)
+|        |     |  +--KM588080_Thunnus_albacares
+|        |     +--| (72)
+|        |        +--KP259550_Thunnus_albacares
+|     +--| (37)
+|     |  |          +**GU256528_Thunnus_albacares
+|     |  |       +--|
+|     |  |       |  +**NC_014061_Thunnus_albacares
+|     |  |  +----| (96)
+|     |  |  |    +--JN086153_Thunnus_albacares
+|     |  +--| (76)
+|     |     |  +--JN086152_Thunnus_obesus
+|     |     +--| (93)
+|     |        |     +--KY400011_Thunnus_obesus
+|     |        |  +--| (48)
+|     |        |  |  +--NC_014059_Thunnus_obesus
+|     |        +--| (88)
+|     |           +--GU256525_Thunnus_obesus
+|  +--| (63)
+|  |  |  +--GU256523_Thunnus_maccoyii
+|  |  +--| (44)
+|  |     |  +--------------------KF925362_Thunnus_maccoyii
+|  |     +--| (43)
+|  |        +--PV069719_Thunnus_maccoyii
++--| (56)
+|  |        +--GU256522_Thunnus_thynnus
+|  |     +--| (91)
+|  |     |  +--NC_014052_Thunnus_thynnus
+|  |  +--| (69)
+|  |  |  +----------KF906720_Thunnus_thynnus
+|  +--| (67)
+|     +----JN086149_Thunnus_thynnus
+|
+|     +--AY302574_Thunnus_thynnus
+|  +--| (97)
+|  |  +--NC_004901_Thunnus_thynnus
++--| (33)
+   +--MT410869_Thunnus_thynnus
+
+
+Consensus tree in newick format: 
+
+(AB097669_Thunnus_thynnus:0.0000024761,(((((((((((AB101291_Thunnus_alalunga:0.0000024761,NC_005317_Thunnus_alalunga:0.0000024761)94:0.0007688355,(GU256526_Thunnus_alalunga:0.0007756947,KP259549_Thunnus_alalunga:0.0003808879)66:0.0000024761)66:0.0003880127,JN086151_Thunnus_alalunga:0.0016103608)67:0.0000024784,(GU256524_Thunnus_orientalis:0.0008177327,NC_008455_Thunnus_orientalis:0.0007649249)76:0.0011956359)76:0.0016855191,KF906721_Thunnus_orientalis:0.0017199557)99:0.0031427910,MW232431_Thunnus_tonggol:0.0000024761)93:0.0003834578,(((KM405517_Thunnus_atlanticus:0.0000024761,NC_025519_Thunnus_atlanticus:0.0000024761)98:0.0003812859,KU955344_Thunnus_atlanticus:0.0007746570)64:0.0000024761,KU955343_Thunnus_atlanticus:0.0000024761)97:0.0003829715)30:0.0000024761,(((((HQ425780_Thunnus_tonggol:0.0000000000,NC_020673_Thunnus_tonggol:0.0000000000):0.0000024761,JN086154_Thunnus_tonggol:0.0000024761)100:0.0007774061,((JN086150_Thunnus_maccoyii:0.0007831635,KT724724_Thunnus_albacares:0.0000024761)60:0.0003820583,NC_014101_Thunnus_maccoyii:0.0000024761)61:0.0000025823)19:0.0000024761,MW232430_Thunnus_tonggol:0.0000024761)15:0.0000024761,(KM588080_Thunnus_albacares:0.0000024761,KP259550_Thunnus_albacares:0.0000024761)72:0.0000024761)19:0.0000024761)46:0.0003879599,(((GU256528_Thunnus_albacares:0.0000000000,NC_014061_Thunnus_albacares:0.0000000000):0.0000024761,JN086153_Thunnus_albacares:0.0000024761)96:0.0007961655,(JN086152_Thunnus_obesus:0.0000024761,((KY400011_Thunnus_obesus:0.0003897252,NC_014059_Thunnus_obesus:0.0000024761)48:0.0000021232,GU256525_Thunnus_obesus:0.0000024761)88:0.0000024761)93:0.0004139758)76:0.0003880745)37:0.0003990594,(GU256523_Thunnus_maccoyii:0.0000024761,(KF925362_Thunnus_maccoyii:0.0030829253,PV069719_Thunnus_maccoyii:0.0003297135)43:0.0000193037)44:0.0000360319)63:0.0003948833,(((GU256522_Thunnus_thynnus:0.0000024761,NC_014052_Thunnus_thynnus:0.0000024761)91:0.0000024761,KF906720_Thunnus_thynnus:0.0016498504)69:0.0003886121,JN086149_Thunnus_thynnus:0.0007927199)67:0.0004082652)56:0.0000024761,((AY302574_Thunnus_thynnus:0.0000024761,NC_004901_Thunnus_thynnus:0.0000024761)97:0.0003928142,MT410869_Thunnus_thynnus:0.0000024761)33:0.0000024761);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t DORY.treefile -m "HKY{9.06264}+F{0.321924,0.258656,0.210697,0.208722}+I{0.976279}" --length 2640
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /home/jc944626/CowmanLab/bioinfomaniacs/Tuna/Aligns/DORY/Concatenated_Alignment_Cleaned_Per_Taxon.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /home/jc944626/CowmanLab/bioinfomaniacs/Tuna/Aligns/DORY/Concatenated_Alignment_Cleaned_Per_Taxon.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Sep 24 12:57:08 2025
+Total CPU time used: 5.140802 seconds (0h:0m:5s)
+Total wall-clock time used: 5.589861952 seconds (0h:0m:5s)
+
